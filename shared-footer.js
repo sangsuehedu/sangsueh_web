@@ -226,7 +226,7 @@
               <img src="./photos/icons/icon_facebook.svg" alt="Facebook" class="social-app-icon" width="28" height="28"/>
               <div class="social-clean-text">
                 <strong>FB 粉絲專頁</strong>
-                <small>尚學文教旗艦主頁 ↗</small>
+                <small>尚學文教官方主頁 ↗</small>
               </div>
             </a>
 
@@ -234,7 +234,7 @@
               <img src="./photos/icons/icon_facebook.svg" alt="Facebook" class="social-app-icon" width="28" height="28"/>
               <div class="social-clean-text">
                 <strong>FB 尚學文教</strong>
-                <small>日常學習與花絮 ↗</small>
+                <small>尚學文教分站（同步更新） ↗</small>
               </div>
             </a>
 

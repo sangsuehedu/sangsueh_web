@@ -679,11 +679,11 @@
                 <div class="dropdown-item-title">國中文法閱讀精進</div>
                 <div class="dropdown-item-desc">心智圖文法 × 會考錯題剖析（七～九年級）</div>
               </a>
-              <a href="./courses.html#c6" class="dropdown-item">
+              <a href="./course-gept.html" class="dropdown-item">
                 <div class="dropdown-item-title">全民英檢 GEPT</div>
                 <div class="dropdown-item-desc">初級 / 中級全真模考實戰（國高中）</div>
               </a>
-              <a href="./courses.html#c7" class="dropdown-item">
+              <a href="./course-toeic.html" class="dropdown-item">
                 <div class="dropdown-item-title">正規多益 TOEIC</div>
                 <div class="dropdown-item-desc">高階 200 題極限配速衝刺（高中/升學證照）</div>
               </a>
@@ -923,14 +923,14 @@
                 <div class="d-sub">心智圖文法 × 會考錯題剖析（七～九年級）</div>
               </div>
             </a>
-            <a class="drawer-link" href="./courses.html#c6">
+            <a class="drawer-link" href="./course-gept.html">
               <div class="drawer-link-icon"><span class="d-badge">06</span></div>
               <div class="drawer-link-body">
                 <div class="d-name">全民英檢 GEPT</div>
                 <div class="d-sub">初級 / 中級全真模考實戰（國高中）</div>
               </div>
             </a>
-            <a class="drawer-link" href="./courses.html#c7">
+            <a class="drawer-link" href="./course-toeic.html">
               <div class="drawer-link-icon"><span class="d-badge">07</span></div>
               <div class="drawer-link-body">
                 <div class="d-name">正規多益 TOEIC</div>

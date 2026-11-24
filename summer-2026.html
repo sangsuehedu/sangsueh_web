@@ -410,9 +410,25 @@
     }
   
     
+    html, body {
+      overflow-x: clip;
+      max-width: 100%;
+    }
+    .site-header {
+      padding: 0 clamp(14px, 2vw, 32px) !important;
+      gap: 12px !important;
+      box-sizing: border-box !important;
+      width: 100% !important;
+    }
     .site-header-brand {
       display: flex !important;
       align-items: center !important;
+      gap: 10px !important;
+      flex-shrink: 0 !important;
+    }
+    .return-home-badge {
+      white-space: nowrap !important;
+      flex-shrink: 0 !important;
     }
     .brand-logo {
       height: 34px !important;
@@ -444,13 +460,14 @@
     .desktop-nav {
       display: flex !important;
       align-items: center !important;
-      justify-content: center !important;
-      gap: clamp(10px, 1.3vw, 22px) !important;
+      justify-content: flex-end !important;
+      gap: clamp(8px, 0.9vw, 16px) !important;
       flex: 1 !important;
-      margin: 0 auto !important;
+      min-width: 0 !important;
+      margin: 0 !important;
     }
     .desktop-nav a {
-      padding: 6px 4px !important;
+      padding: 6px 2px !important;
       border-radius: 0 !important;
       color: #3F4D49 !important;
       background: transparent !important;
@@ -458,7 +475,8 @@
       text-decoration: none !important;
       transition: color 0.2s ease !important;
       flex-shrink: 0 !important;
-      font-size: clamp(13px, 1.1vw, 14.5px) !important;
+      white-space: nowrap !important;
+      font-size: clamp(12.5px, 0.95vw, 14px) !important;
       font-weight: 750 !important;
       box-shadow: none !important;
     }
@@ -470,10 +488,10 @@
       background: #C96D45 !important;
       color: #FFFFFF !important;
       font-weight: 850 !important;
-      padding: 7px 16px !important;
+      padding: 6px 14px !important;
       border-radius: 999px !important;
       box-shadow: 0 4px 12px rgba(201, 109, 69, 0.25) !important;
-      margin-left: 8px !important;
+      margin-left: 4px !important;
     }
     .desktop-nav a.nav-highlight:hover {
       background: #B35830 !important;
@@ -602,8 +620,8 @@
       color: #C96D45 !important;
     }
 
-    /* 手機版純淨版面 (Mobile Media Queries) */
-    @media (max-width: 900px) {
+    /* 窄筆電與手機版切換抽屜選單，避免導覽列重疊與溢出 */
+    @media (max-width: 1260px) {
       .site-header {
         height: 52px !important;
         padding: 0 14px !important;
@@ -1545,6 +1563,31 @@
       }
     }
   </style>
+
+  <!-- Google tag (gtag.js) - GA4 -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-MFRS7NF134"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-MFRS7NF134');
+  </script>
+
+  <!-- Meta Pixel Code -->
+  <script>
+    !function(f,b,e,v,n,t,s)
+    {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+    n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+    if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+    n.queue=[];t=b.createElement(e);t.async=!0;
+    t.src=v;s=b.getElementsByTagName(e)[0];
+    s.parentNode.insertBefore(t,s)}(window, document,'script',
+    'https://connect.facebook.net/en_US/fbevents.js');
+    fbq('init', '1682754406855778');
+    fbq('track', 'PageView');
+  </script>
+  <noscript><img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=1682754406855778&ev=PageView&noscript=1" alt=""/></noscript>
+  <!-- End Meta Pixel Code -->
 </head>
 
 <body class="__variable_geist_0tvmz3h __variable_geist_mono_1diim1n antialiased">
@@ -1562,7 +1605,6 @@
       
       <!-- 電腦版完整導覽列 (Desktop Navigation) -->
       <nav class="desktop-nav" aria-label="主要導覽">
-        <a href="./index.html" style="color: #C96D45; font-weight: 800;">🏫 招生首頁</a>
         <a href="#about">夏日序章</a>
         <a href="#farm">食農教育</a>
         <a href="#science">科學探究</a>
@@ -1574,12 +1616,12 @@
         <a href="#sdgs">國際與大坑</a>
         <a href="#quotes">孩子金句</a>
         <a href="#moments">照片集</a>
-        <a class="nav-highlight" href="#onsite">🎪 現場互動</a>
+        <a class="nav-highlight" href="#onsite">🎪 成果互動</a>
       </nav>
 
       <!-- 手機版極致簡潔導覽按鈕 (Mobile Clean Actions) -->
       <div class="mobile-header-actions">
-        <a class="mobile-cta-btn" href="#onsite">🎪 現場集章</a>
+        <a class="mobile-cta-btn" href="#onsite">🎪 成果互動</a>
         <button class="mobile-menu-btn" type="button" id="mobile-menu-trigger" aria-label="開啟專題目錄">
           <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg>
           <span>目錄</span>
@@ -2158,19 +2200,19 @@
     <!-- ON-SITE LIVE INTERACTIVE SECTION -->
     <section class="onsite-interactive" id="onsite">
       <div class="onsite-header">
-        <p class="issue">EXHIBITION LIVE HUB</p>
-        <h2>🎪 成果展發表會 · 現場親子互動專區</h2>
-        <p>歡迎家長與孩子在發表會現場拿著手機共同參與！點擊攤位集章、發表會現場投票、上傳現場拍立得合照與領取電子結業證書。</p>
+        <p class="issue">EXHIBITION ARCHIVE HUB</p>
+        <h2>🎪 暑期成果誌 · 線上回顧互動專區</h2>
+        <p>回顧 2026 暑期成果發表盛況！家長與孩子可在此線上體驗五大展區集章、參與亮點票選、上傳回憶拍立得，並生成電子結業紀念證書。</p>
       </div>
 
       <!-- 1. 現場展區尋寶集章卡 (5 大展區) -->
       <div class="treasure-card">
         <div class="treasure-title">
-          <h3>🎪 1. 尚學文化祭 · 現場闖關集章卡</h3>
+          <h3>🎪 1. 尚學文化祭 · 五大展區線上回顧集章卡</h3>
           <span style="font-weight: 800; color: #C96D45;" id="stamp-progress-text">已解鎖 0 / 5 展區</span>
         </div>
         <p style="color: #68706D; font-size: 14px; margin-bottom: 16px;">
-          規則：每完成一個闖關遊戲，關主將協助蓋章，集滿所有印章，則可至禮物台兌換！
+          回顧體驗：點擊下方展區卡片模擬收集文化祭五大關卡印章，重溫孩子當日擔任小小關主與解說員的精彩旅程！
         </p>
         <div class="stamp-grid">
           <div class="stamp-item stamp-featured" id="stamp-zone-1" onclick="toggleStamp(this, '暑期學習成果展區', 1)">
@@ -2206,9 +2248,9 @@
         </div>
       </div>
 
-      <!-- 2. 發表會現場成果即時票選 -->
+      <!-- 2. 發表會成果亮點回顧票選 -->
       <div style="margin-bottom: 40px;">
-        <h3 style="font-family: Noto Serif TC, serif; font-size: 22px; color: #24312E; margin-bottom: 12px;">🗳️ 2. 發表會現場成果即時票選</h3>
+        <h3 style="font-family: Noto Serif TC, serif; font-size: 22px; color: #24312E; margin-bottom: 12px;">🗳️ 2. 暑期成果亮點回顧票選</h3>
         <p style="color: #68706D; font-size: 14px; margin-bottom: 20px;">欣賞完各組孩子的上台發表與現場作品，為您印象最深刻的亮點投下一票：</p>
         <div class="voting-grid">
           <div class="vote-card">
@@ -2232,15 +2274,15 @@
         </div>
       </div>
 
-      <!-- 3. 現場頒獎典禮 · 電子結業證書頒發 -->
+      <!-- 3. 電子結業證書頒發 -->
       <div class="certificate-card">
         <h3 style="font-family: Noto Serif TC, serif; font-size: 26px; color: #24312E; margin-bottom: 8px;">🎓 3. 2026 暑期頂尖計劃 · 電子結業證書</h3>
-        <p style="color: #59615E; font-size: 15px;">成果展頒獎環節，輸入孩子與家長姓名，現場生成帶有營隊金印的紀念證書！</p>
+        <p style="color: #59615E; font-size: 15px;">輸入孩子與家長姓名，立即生成帶有 2026 暑期營隊金印的電子典藏紀念證書！</p>
         <div class="cert-inputs">
           <input type="text" id="cert-child-input" placeholder="孩子姓名（例如：陳小明）"/>
           <input type="text" id="cert-parent-input" placeholder="家長姓名（例如：陳爸爸）"/>
         </div>
-        <button class="btn-generate-cert" onclick="generateCertificate()">🎓 現場生成結業證書</button>
+        <button class="btn-generate-cert" onclick="generateCertificate()">🎓 生成電子結業證書</button>
       </div>
     </section>
 
@@ -2279,11 +2321,11 @@
           <button class="paper-button" type="submit" id="btn-quiz-submit" disabled>送出我的投票 🗳️</button>
         </form>
 
-        <!-- 家長投票即時統計資料區 -->
+        <!-- 家長投票統計資料區 -->
         <div class="poll-stats-box" id="poll-stats-box" style="margin-top: 36px; padding-top: 24px; border-top: 1px dashed rgba(0,0,0,0.15);">
           <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 16px;">
-            <h3 style="font-family: Noto Serif TC, serif; font-size: 18px; color: #24312E; margin: 0;">📊 家長投票即時統計結果</h3>
-            <span style="font-size: 13px; color: #C96D45; font-weight: 800;" id="poll-total-count">累積 105 票</span>
+            <h3 style="font-family: Noto Serif TC, serif; font-size: 18px; color: #24312E; margin: 0;">📊 家長回顧投票統計結果</h3>
+            <span style="font-size: 13px; color: #C96D45; font-weight: 800;" id="poll-total-count">累積 108 票</span>
           </div>
           <div id="poll-bars-list" style="display: flex; flex-direction: column; gap: 12px;">
             <!-- Bar items rendered dynamically via JS -->
@@ -2368,7 +2410,7 @@
                 <img src="./photos/icons/icon_facebook.svg" alt="Facebook" class="social-app-icon" width="28" height="28"/>
                 <div class="social-clean-text">
                   <strong>FB 粉絲專頁</strong>
-                  <small>尚學文教旗艦主頁 ↗</small>
+                  <small>尚學文教官方主頁 ↗</small>
                 </div>
               </a>
 
@@ -2376,7 +2418,7 @@
                 <img src="./photos/icons/icon_facebook.svg" alt="Facebook" class="social-app-icon" width="28" height="28"/>
                 <div class="social-clean-text">
                   <strong>FB 尚學文教</strong>
-                  <small>日常學習與花絮 ↗</small>
+                  <small>尚學文教分站（同步更新） ↗</small>
                 </div>
               </a>
 
@@ -2519,8 +2561,8 @@
       votes: { 1: 12, 2: 18, 3: 15 },
       stamps: [false, false, false, false],
       comments: [
-        { id: 'c_default_1', author: '林媽媽', msg: '看見你認真完成每一步，真的很棒！', time: '10:15', likes: 5, deviceId: 'system' },
-        { id: 'c_default_2', author: '張爸爸', msg: '謝謝老師們的用心照料與引導，孩子回家一直講農場的故事！', time: '10:42', likes: 8, deviceId: 'system' }
+        { id: 'c_default_1', author: '林媽媽', msg: '看見你認真完成每一步，真的很棒！', time: '2026/08/28', likes: 5, deviceId: 'system' },
+        { id: 'c_default_2', author: '張爸爸', msg: '謝謝老師們的用心照料與引導，孩子回家一直講農場的故事！', time: '2026/08/28', likes: 8, deviceId: 'system' }
       ],
       polaroids: []
     };
@@ -3225,7 +3267,7 @@
             <a class="drawer-link" href="#quotes"><span class="d-num">💬</span>孩子真情金句牆</a>
             <a class="drawer-link" href="#roadmap"><span class="d-num">🗺️</span>雙月全能成長素養旅程</a>
             <a class="drawer-link" href="#moments"><span class="d-num">📸</span>149+ 張現場精彩全紀錄</a>
-            <a class="drawer-link drawer-highlight" href="#onsite"><span class="d-num">🏆</span>🎪 現場闖關集章 & 結業證書</a>
+            <a class="drawer-link drawer-highlight" href="#onsite"><span class="d-num">🏆</span>🎪 成果誌互動集章 & 結業證書</a>
           </div>
         </div>
       </div>
