@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /index_v2.html
+
+Sitemap: https://sangsuehedu.github.io/sangsueh_web/sitemap.xml
