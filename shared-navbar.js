@@ -1292,6 +1292,143 @@
   global.renderSangSuehNavbar = renderNavbar;
   global.getSangSuehNavbarHTML = generateNavbarHTML;
 
+  // =========================================================
+  // 全站共用：30 秒極簡回電彈窗（攔截全站 Google 表單連結並直寄 Gmail 通知）
+  // =========================================================
+  function submitSangSuehLead(payload) {
+    const emailReq = fetch('https://formsubmit.co/ajax/sangsueh.edu@gmail.com', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
+      body: JSON.stringify({
+        _subject: '【尚學官網新詢問】' + payload.name + '（' + payload.school + ' / ' + payload.grade + '）',
+        _template: 'table',
+        家長稱呼: payload.name,
+        聯絡電話: payload.phone,
+        就讀國小: payload.school,
+        孩子年級: payload.grade,
+        來源頁面: payload.source || document.title
+      })
+    }).catch(function () {});
+
+    const fd = new FormData();
+    fd.append('entry.1074543412', '待確認（官網極簡預約）');
+    fd.append('entry.219967263', payload.school);
+    fd.append('entry.1985634940', payload.grade);
+    fd.append('entry.2119647159', '尚未確定，想先了解適合的班別');
+    fd.append('entry.1383853819', '作業需要協助');
+    fd.append('entry.981478918', payload.name);
+    fd.append('entry.581984361', '電話');
+    fd.append('entry.697388665', '聯絡電話：' + payload.phone + '（來源：' + (payload.source || document.title) + '）');
+    fd.append('entry.2017729759', 'Google');
+
+    const gformReq = fetch('https://docs.google.com/forms/d/e/1FAIpQLSc1BAJFgODdtTjtbdpeRYENubrBgTyIlZJ-Ar8qF0plnQbIKA/formResponse', {
+      method: 'POST', mode: 'no-cors', body: fd
+    }).catch(function () {});
+
+    if (typeof gtag === 'function') gtag('event', 'generate_lead', { school: payload.school, grade: payload.grade });
+    if (typeof fbq === 'function') fbq('track', 'Lead');
+    return Promise.all([emailReq, gformReq]);
+  }
+
+  function ensureQuickLeadModal() {
+    if (document.getElementById('quick-lead-modal')) return;
+    const style = document.createElement('style');
+    style.textContent = `
+      #quick-lead-modal { display:none; position:fixed; inset:0; z-index:99999; background:rgba(20,32,28,0.62); backdrop-filter:blur(3px); align-items:center; justify-content:center; padding:16px; }
+      #quick-lead-modal.open { display:flex; }
+      .ql-modal-card { width:100%; max-width:440px; background:#FFFDF8; border:2px solid #231F20; border-radius:16px; padding:22px 20px; box-shadow:0 16px 40px rgba(0,0,0,0.28); position:relative; font-family:'Noto Sans TC',sans-serif; text-align:left; }
+    `;
+    document.head.appendChild(style);
+
+    const wrap = document.createElement('div');
+    wrap.id = 'quick-lead-modal';
+    wrap.setAttribute('role', 'dialog');
+    wrap.setAttribute('aria-modal', 'true');
+    wrap.setAttribute('aria-labelledby', 'ql-modal-title');
+    wrap.innerHTML = `
+      <div class="ql-modal-card">
+        <button type="button" id="ql-modal-close" aria-label="關閉視窗" style="position:absolute; top:12px; right:12px; width:30px; height:30px; border-radius:50%; border:1.5px solid #cbd5e0; background:#fff; font-size:16px; font-weight:700; cursor:pointer; color:#231F20;">✕</button>
+        <div style="font-size:11.5px; font-weight:800; color:#C96D45; margin-bottom:4px;">免出門・30 秒快速詢問</div>
+        <h3 id="ql-modal-title" style="font-family:'Noto Serif TC',serif; font-size:20px; font-weight:900; margin:0 0 6px; color:#231F20;">線上問名額與接送時間</h3>
+        <p style="font-size:13px; color:#4A4440; margin:0 0 14px; line-height:1.5;">留下聯絡方式後，我們將於 1 個工作天內致電回覆您該校年級剩餘名額與接送安排。</p>
+        <form id="modal-quick-lead-form" style="display:grid; gap:10px;">
+          <div>
+            <label for="mql-name" style="display:block; font-size:12px; font-weight:700; color:#4A4440; margin-bottom:3px;">家長稱呼 *</label>
+            <input id="mql-name" type="text" required placeholder="例如：陳媽媽 / 林先生" style="width:100%; box-sizing:border-box; padding:9px 11px; border:1.5px solid #cbd5e0; border-radius:8px; font-size:14px; background:#fff;"/>
+          </div>
+          <div>
+            <label for="mql-phone" style="display:block; font-size:12px; font-weight:700; color:#4A4440; margin-bottom:3px;">聯絡電話 *</label>
+            <input id="mql-phone" type="tel" required placeholder="09xx-xxx-xxx" style="width:100%; box-sizing:border-box; padding:9px 11px; border:1.5px solid #cbd5e0; border-radius:8px; font-size:14px; background:#fff;"/>
+          </div>
+          <div style="display:grid; grid-template-columns:1fr 1fr; gap:8px;">
+            <div>
+              <label for="mql-school" style="display:block; font-size:12px; font-weight:700; color:#4A4440; margin-bottom:3px;">就讀國小</label>
+              <select id="mql-school" style="width:100%; box-sizing:border-box; padding:9px 8px; border:1.5px solid #cbd5e0; border-radius:8px; font-size:13.5px; background:#fff;">
+                <option value="右昌國小">右昌國小</option>
+                <option value="莒光國小">莒光國小</option>
+                <option value="加昌國小">加昌國小</option>
+                <option value="屏山國小">屏山國小</option>
+                <option value="援中國小">援中國小</option>
+                <option value="油廠國小">油廠國小</option>
+                <option value="其他學校 / 幼兒園">其他 / 幼兒園</option>
+              </select>
+            </div>
+            <div>
+              <label for="mql-grade" style="display:block; font-size:12px; font-weight:700; color:#4A4440; margin-bottom:3px;">孩子年級 *</label>
+              <select id="mql-grade" required style="width:100%; box-sizing:border-box; padding:9px 8px; border:1.5px solid #cbd5e0; border-radius:8px; font-size:13.5px; background:#fff;">
+                <option value="大班畢業升小一">大班 / 升小一</option>
+                <option value="國小一、二年級" selected>國小一、二年級</option>
+                <option value="國小三、四年級">國小三、四年級</option>
+                <option value="國小五、六年級">國小五、六年級</option>
+                <option value="國中">國中</option>
+              </select>
+            </div>
+          </div>
+          <button type="submit" id="mql-submit-btn" style="margin-top:4px; width:100%; padding:11px 16px; background:#C96D45; color:#fff; border:none; border-radius:10px; font-size:14.5px; font-weight:800; cursor:pointer;">👉 一鍵送出・專人回電</button>
+          <div id="mql-success" style="display:none; padding:12px; background:#f0fff4; border:1.5px solid #68d391; border-radius:8px; color:#22543d; font-size:13.5px; font-weight:700; text-align:center;">
+            ✅ 已收到您的查詢！我們將於 1 個工作天內致電聯繫您。
+          </div>
+        </form>
+      </div>
+    `;
+    document.body.appendChild(wrap);
+
+    document.getElementById('ql-modal-close').addEventListener('click', function () { wrap.classList.remove('open'); });
+    wrap.addEventListener('click', function (e) { if (e.target === wrap) wrap.classList.remove('open'); });
+    document.getElementById('modal-quick-lead-form').addEventListener('submit', function (e) {
+      e.preventDefault();
+      const name = document.getElementById('mql-name').value.trim();
+      const phone = document.getElementById('mql-phone').value.trim();
+      const school = document.getElementById('mql-school').value;
+      const grade = document.getElementById('mql-grade').value;
+      if (!name || !phone) return;
+      const btn = document.getElementById('mql-submit-btn');
+      btn.disabled = true;
+      btn.textContent = '送出中...';
+      submitSangSuehLead({ name: name, phone: phone, school: school, grade: grade, source: document.title }).finally(function () {
+        btn.style.display = 'none';
+        document.getElementById('mql-success').style.display = 'block';
+      });
+    });
+  }
+
+  function openQuickModal() {
+    ensureQuickLeadModal();
+    const modal = document.getElementById('quick-lead-modal');
+    if (modal) modal.classList.add('open');
+  }
+
+  global.openSangSuehQuickModal = openQuickModal;
+  global.submitSangSuehLead = submitSangSuehLead;
+
+  document.addEventListener('click', function (e) {
+    const trigger = e.target.closest('.open-quick-lead-modal, a[href*="docs.google.com/forms"]');
+    if (!trigger) return;
+    if (trigger.hasAttribute('data-allow-external-form')) return;
+    e.preventDefault();
+    openQuickModal();
+  });
+
   // 自動化掛載
   if (document.readyState === 'loading') {
     document.addEventListener('DOMContentLoaded', function () {
@@ -1299,12 +1436,14 @@
       if (container) {
         renderNavbar('#site-navbar-container');
       }
+      ensureQuickLeadModal();
     });
   } else {
     const container = document.getElementById('site-navbar-container');
     if (container) {
       renderNavbar('#site-navbar-container');
     }
+    ensureQuickLeadModal();
   }
 
 })(typeof window !== 'undefined' ? window : this);

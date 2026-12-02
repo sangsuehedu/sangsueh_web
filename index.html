@@ -3523,9 +3523,6 @@
           <a class="btn-mook-secondary" href="tel:073646570" style="padding:10px 18px; font-size:13.5px;">
             <span>📞 平日 11:30–19:30 直撥 07-364-6570</span>
           </a>
-          <a href="https://docs.google.com/forms/d/e/1FAIpQLSc1BAJFgODdtTjtbdpeRYENubrBgTyIlZJ-Ar8qF0plnQbIKA/viewform" target="_blank" rel="noopener noreferrer" style="font-size:12.5px; color:var(--ink-soft); text-decoration:underline;">
-            或填寫完整詳細問卷 ↗
-          </a>
         </div>
         <script>
           (function() {
@@ -3541,24 +3538,15 @@
               var btn = document.getElementById('ql-submit-btn');
               btn.disabled = true;
               btn.innerHTML = '<span>送出中...</span>';
-              var fd = new FormData();
-              fd.append('entry.1074543412', '待確認（官網極簡預約）');
-              fd.append('entry.219967263', school);
-              fd.append('entry.1985634940', grade);
-              fd.append('entry.2119647159', '尚未確定，想先了解適合的班別');
-              fd.append('entry.1383853819', '作業需要協助');
-              fd.append('entry.981478918', name);
-              fd.append('entry.581984361', '電話');
-              fd.append('entry.697388665', '聯絡電話：' + phone + '（官網30秒極簡預約）');
-              fd.append('entry.2017729759', 'Google');
-              fetch('https://docs.google.com/forms/d/e/1FAIpQLSc1BAJFgODdtTjtbdpeRYENubrBgTyIlZJ-Ar8qF0plnQbIKA/formResponse', {
-                method: 'POST', mode: 'no-cors', body: fd
-              }).finally(function() {
-                if (typeof gtag === 'function') gtag('event', 'generate_lead', { school: school, grade: grade });
-                if (typeof fbq === 'function') fbq('track', 'Lead');
+              var done = function() {
                 btn.style.display = 'none';
                 document.getElementById('ql-success').style.display = 'block';
-              });
+              };
+              if (typeof window.submitSangSuehLead === 'function') {
+                window.submitSangSuehLead({ name: name, phone: phone, school: school, grade: grade, source: '首頁內嵌表單' }).finally(done);
+              } else {
+                done();
+              }
             });
           })();
         </script>
@@ -3701,102 +3689,7 @@
   </button>
   <style>
     @media (min-width: 769px) { .desktop-quick-float { display: inline-flex !important; align-items: center; gap: 6px; } }
-    #quick-lead-modal { display:none; position:fixed; inset:0; z-index:9999; background:rgba(20,32,28,0.62); backdrop-filter:blur(3px); align-items:center; justify-content:center; padding:16px; }
-    #quick-lead-modal.open { display:flex; }
-    .ql-modal-card { width:100%; max-width:440px; background:#FFFDF8; border:2px solid #231F20; border-radius:16px; padding:22px 20px; box-shadow:0 16px 40px rgba(0,0,0,0.28); position:relative; }
   </style>
-
-  <!-- 30 秒極簡回電彈窗 -->
-  <div id="quick-lead-modal" role="dialog" aria-modal="true" aria-labelledby="ql-modal-title">
-    <div class="ql-modal-card">
-      <button type="button" id="ql-modal-close" aria-label="關閉視窗" style="position:absolute; top:12px; right:12px; width:30px; height:30px; border-radius:50%; border:1.5px solid #cbd5e0; background:#fff; font-size:16px; font-weight:700; cursor:pointer; color:#231F20;">✕</button>
-      <div style="font-size:11.5px; font-weight:800; color:#C96D45; margin-bottom:4px;">免出門・30 秒快速詢問</div>
-      <h3 id="ql-modal-title" style="font-family:'Noto Serif TC',serif; font-size:20px; font-weight:900; margin:0 0 6px; color:#231F20;">線上問名額與接送時間</h3>
-      <p style="font-size:13px; color:#4A4440; margin:0 0 14px; line-height:1.5;">留下聯絡方式後，我們將於 1 個工作天內致電回覆您該校年級剩餘名額與接送安排。</p>
-      <form id="modal-quick-lead-form" style="display:grid; gap:10px;">
-        <div>
-          <label for="mql-name" style="display:block; font-size:12px; font-weight:700; color:#4A4440; margin-bottom:3px;">家長稱呼 *</label>
-          <input id="mql-name" type="text" required placeholder="例如：陳媽媽 / 林先生" style="width:100%; box-sizing:border-box; padding:9px 11px; border:1.5px solid #cbd5e0; border-radius:8px; font-size:14px; background:#fff;"/>
-        </div>
-        <div>
-          <label for="mql-phone" style="display:block; font-size:12px; font-weight:700; color:#4A4440; margin-bottom:3px;">聯絡電話 *</label>
-          <input id="mql-phone" type="tel" required placeholder="09xx-xxx-xxx" style="width:100%; box-sizing:border-box; padding:9px 11px; border:1.5px solid #cbd5e0; border-radius:8px; font-size:14px; background:#fff;"/>
-        </div>
-        <div style="display:grid; grid-template-columns:1fr 1fr; gap:8px;">
-          <div>
-            <label for="mql-school" style="display:block; font-size:12px; font-weight:700; color:#4A4440; margin-bottom:3px;">就讀國小</label>
-            <select id="mql-school" style="width:100%; box-sizing:border-box; padding:9px 8px; border:1.5px solid #cbd5e0; border-radius:8px; font-size:13.5px; background:#fff;">
-              <option value="右昌國小">右昌國小</option>
-              <option value="莒光國小">莒光國小</option>
-              <option value="加昌國小">加昌國小</option>
-              <option value="屏山國小">屏山國小</option>
-              <option value="援中國小">援中國小</option>
-              <option value="油廠國小">油廠國小</option>
-              <option value="其他學校 / 幼兒園">其他 / 幼兒園</option>
-            </select>
-          </div>
-          <div>
-            <label for="mql-grade" style="display:block; font-size:12px; font-weight:700; color:#4A4440; margin-bottom:3px;">孩子年級 *</label>
-            <select id="mql-grade" required style="width:100%; box-sizing:border-box; padding:9px 8px; border:1.5px solid #cbd5e0; border-radius:8px; font-size:13.5px; background:#fff;">
-              <option value="大班畢業升小一">大班 / 升小一</option>
-              <option value="國小一、二年級" selected>國小一、二年級</option>
-              <option value="國小三、四年級">國小三、四年級</option>
-              <option value="國小五、六年級">國小五、六年級</option>
-              <option value="國中">國中</option>
-            </select>
-          </div>
-        </div>
-        <button type="submit" id="mql-submit-btn" style="margin-top:4px; width:100%; padding:11px 16px; background:#C96D45; color:#fff; border:none; border-radius:10px; font-size:14.5px; font-weight:800; cursor:pointer;">👉 一鍵送出・專人回電</button>
-        <div id="mql-success" style="display:none; padding:12px; background:#f0fff4; border:1.5px solid #68d391; border-radius:8px; color:#22543d; font-size:13.5px; font-weight:700; text-align:center;">
-          ✅ 已收到您的查詢！我們將於 1 個工作天內致電聯繫您。
-        </div>
-      </form>
-    </div>
-  </div>
-
-  <script>
-    (function() {
-      var modal = document.getElementById('quick-lead-modal');
-      var closeBtn = document.getElementById('ql-modal-close');
-      document.querySelectorAll('.open-quick-lead-modal').forEach(function(el) {
-        el.addEventListener('click', function() { modal.classList.add('open'); });
-      });
-      if (closeBtn) closeBtn.addEventListener('click', function() { modal.classList.remove('open'); });
-      if (modal) modal.addEventListener('click', function(e) { if (e.target === modal) modal.classList.remove('open'); });
-      var mForm = document.getElementById('modal-quick-lead-form');
-      if (mForm) {
-        mForm.addEventListener('submit', function(e) {
-          e.preventDefault();
-          var name = document.getElementById('mql-name').value.trim();
-          var phone = document.getElementById('mql-phone').value.trim();
-          var school = document.getElementById('mql-school').value;
-          var grade = document.getElementById('mql-grade').value;
-          if (!name || !phone) return;
-          var btn = document.getElementById('mql-submit-btn');
-          btn.disabled = true;
-          btn.textContent = '送出中...';
-          var fd = new FormData();
-          fd.append('entry.1074543412', '待確認（官網極簡彈窗預約）');
-          fd.append('entry.219967263', school);
-          fd.append('entry.1985634940', grade);
-          fd.append('entry.2119647159', '尚未確定，想先了解適合的班別');
-          fd.append('entry.1383853819', '作業需要協助');
-          fd.append('entry.981478918', name);
-          fd.append('entry.581984361', '電話');
-          fd.append('entry.697388665', '聯絡電話：' + phone + '（官網彈窗30秒預約）');
-          fd.append('entry.2017729759', 'Google');
-          fetch('https://docs.google.com/forms/d/e/1FAIpQLSc1BAJFgODdtTjtbdpeRYENubrBgTyIlZJ-Ar8qF0plnQbIKA/formResponse', {
-            method: 'POST', mode: 'no-cors', body: fd
-          }).finally(function() {
-            if (typeof gtag === 'function') gtag('event', 'generate_lead', { school: school, grade: grade });
-            if (typeof fbq === 'function') fbq('track', 'Lead');
-            btn.style.display = 'none';
-            document.getElementById('mql-success').style.display = 'block';
-          });
-        });
-      }
-    })();
-  </script>
 
   <script>
     const toggleBtn = document.getElementById('toggle-embed-form');
