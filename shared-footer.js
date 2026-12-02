@@ -17,12 +17,12 @@
     .site-footer {
       background: #14201C !important;
       color: #E2ECE6 !important;
-      padding: clamp(48px, 6vw, 80px) clamp(16px, 5vw, 60px) 36px !important;
+      padding: clamp(32px, 4vw, 52px) clamp(16px, 5vw, 60px) 24px !important;
       width: 100% !important;
       box-sizing: border-box !important;
       border-top: 3px solid #C96D45 !important;
       font-family: -apple-system, BlinkMacSystemFont, "Noto Sans TC", "Microsoft JhengHei", sans-serif !important;
-      line-height: 1.6 !important;
+      line-height: 1.5 !important;
     }
     .footer-container {
       max-width: 1240px !important;
@@ -173,14 +173,14 @@
     /* 頁尾底欄：接送學區與版權宣告 */
     .footer-bottom-bar {
       border-top: 1px solid rgba(255, 255, 255, 0.1) !important;
-      margin-top: clamp(36px, 5vw, 50px) !important;
-      padding-top: 22px !important;
+      margin-top: clamp(22px, 3vw, 32px) !important;
+      padding-top: 16px !important;
       display: flex !important;
       flex-direction: column !important;
-      gap: 8px !important;
+      gap: 6px !important;
       align-items: center !important;
       text-align: center !important;
-      font-size: 12.5px !important;
+      font-size: 12px !important;
       color: #83978E !important;
     }
     .footer-bottom-bar p {
@@ -191,15 +191,30 @@
     @media (max-width: 860px) {
       .footer-top-grid {
         grid-template-columns: 1fr !important;
-        gap: 32px !important;
+        gap: 22px !important;
       }
       .social-links-clean-grid {
-        grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)) !important;
+        grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+        gap: 10px 14px !important;
       }
     }
     @media (max-width: 520px) {
       .social-links-clean-grid {
-        grid-template-columns: 1fr !important;
+        grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+        gap: 8px 10px !important;
+      }
+      .social-clean-item {
+        gap: 8px !important;
+        padding: 4px 0 !important;
+      }
+      .social-app-icon {
+        width: 24px !important;
+        height: 24px !important;
+        min-width: 24px !important;
+        min-height: 24px !important;
+      }
+      .social-clean-text small {
+        display: none !important;
       }
     }
   `;

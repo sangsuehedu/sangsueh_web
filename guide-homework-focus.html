@@ -8,8 +8,10 @@
   <link rel="canonical" href="https://sangsuehedu.github.io/sangsueh_web/guide-homework-focus.html"/>
   <link rel="shortcut icon" href="./favicon.png?v=20260906_v2" type="image/png"/>
   <link rel="icon" href="./favicon.png?v=20260906_v2" type="image/png"/>
-  <link rel="stylesheet" href="./index.css"/>
-  <link rel="stylesheet" href="./mook-ui.css"/>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&family=Noto+Serif+TC:wght@600;700;800;900&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="./mook-ui.css?v=20260911_v12"/>
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-MFRS7NF134"></script>
   <script>
     window.dataLayer = window.dataLayer || [];
@@ -37,7 +39,7 @@
         "author": { "@type": "Organization", "name": "尚學文教" },
         "publisher": { "@type": "Organization", "name": "尚學文教", "url": "https://sangsuehedu.github.io/sangsueh_web/" },
         "datePublished": "2026-12-01",
-        "dateModified": "2026-12-01",
+        "dateModified": "2026-12-02",
         "mainEntityOfPage": "https://sangsuehedu.github.io/sangsueh_web/guide-homework-focus.html"
       },
       {
@@ -51,43 +53,48 @@
   }
   </script>
   <style>
-    .guide-wrap { max-width: 860px; margin: 0 auto; padding: 36px 20px 64px; }
-    .guide-card { background: #fffdf8; border: 2px solid var(--ink); border-radius: 16px; padding: 32px 28px; box-shadow: 5px 5px 0 rgba(35,31,32,0.08); }
-    .guide-card h1 { font-family: 'Noto Serif TC', serif; font-size: clamp(24px, 3.6vw, 32px); line-height: 1.35; margin: 12px 0 16px; color: var(--ink); }
-    .guide-card h2 { font-family: 'Noto Serif TC', serif; font-size: 20px; margin: 28px 0 10px; color: var(--ink); border-left: 4px solid var(--orange); padding-left: 12px; }
-    .guide-card p, .guide-card li { font-size: 15.5px; line-height: 1.85; color: var(--ink-soft); }
-    .guide-box { background: var(--paper-cream); border: 1px dashed var(--orange); border-radius: 12px; padding: 16px 20px; margin: 18px 0; }
-    .guide-cta-row { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 28px; }
+    body { background: #FAF6EC; color: #231F20; font-family: 'Noto Sans TC', sans-serif; margin: 0; }
+    .guide-shell { max-width: 920px; margin: 0 auto; padding: 32px 20px 72px; }
+    .guide-paper { background: #FFFDF8; border: 2px solid #231F20; border-radius: 18px; padding: clamp(24px, 4vw, 42px); box-shadow: 6px 6px 0 rgba(35,31,32,0.08); position: relative; }
+    .guide-tag { display: inline-block; background: #231F20; color: #FAF6EC; font-size: 11.5px; font-weight: 800; letter-spacing: 0.08em; padding: 5px 14px; border-radius: 999px; margin-bottom: 14px; }
+    .guide-paper h1 { font-family: 'Noto Serif TC', serif; font-size: clamp(23px, 3.6vw, 31px); line-height: 1.4; margin: 0 0 16px; color: #231F20; }
+    .guide-lead { font-size: 16px; line-height: 1.85; color: #4A4440; border-bottom: 1px dashed #D6CFC2; padding-bottom: 18px; margin-bottom: 24px; }
+    .guide-paper h2 { font-family: 'Noto Serif TC', serif; font-size: 20px; margin: 28px 0 10px; color: #231F20; border-left: 4px solid #C96D45; padding-left: 12px; }
+    .guide-paper p, .guide-paper li { font-size: 15.5px; line-height: 1.85; color: #4A4440; }
+    .guide-note { background: #F5EFE1; border: 1.5px dashed #C96D45; border-radius: 12px; padding: 16px 20px; margin: 16px 0; }
+    .guide-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 28px; padding-top: 20px; border-top: 1px dashed #D6CFC2; }
+    .guide-btn-main { display: inline-flex; align-items: center; gap: 6px; background: #C96D45; color: #fff; font-weight: 800; font-size: 14.5px; padding: 12px 22px; border-radius: 10px; text-decoration: none; }
+    .guide-btn-sub { display: inline-flex; align-items: center; gap: 6px; background: #fff; color: #231F20; border: 1.5px solid #231F20; font-weight: 700; font-size: 14px; padding: 11px 18px; border-radius: 10px; text-decoration: none; }
   </style>
 </head>
 <body>
-  <div id="shared-navbar-placeholder"></div>
-  <main class="guide-wrap">
-    <article class="guide-card">
-      <div class="mook-badge">STUDY HABIT GUIDE ・ 學習常規專欄</div>
+  <main class="guide-shell">
+    <article class="guide-paper">
+      <span class="guide-tag">STUDY HABIT GUIDE ・ 學習常規專欄</span>
       <h1>低年級寫作業拖拉、小二升小三成績下滑？楠梓資深導師拆解 3 個習慣關鍵</h1>
-      <p>許多家長常疑惑：「孩子小一小二明明都考九十幾分，為什麼升上小三突然滑坡，每天寫作業還寫到晚上九點？」其實關鍵往往不在聰明才智，而是<strong>低年級時沒有把「坐姿握筆、靜心節奏、錯題訂正」這三件事練成反射動作</strong>。</p>
+      <p class="guide-lead">許多家長常疑惑：「孩子小一小二明明都考九十幾分，為什麼升上小三突然滑坡，每天寫作業還寫到晚上九點？」其實關鍵往往在於低年級時沒有把「坐姿握筆、靜心節奏、錯題訂正」練成反射動作。</p>
 
       <h2>關鍵 1：寫字慢又容易喊累，多半卡在「握筆與坐姿」</h2>
-      <p>當孩子用錯誤力道捏筆、趴在桌上寫字時，手部肌肉 10 分鐘就會痠痛，大腦自然會用「發呆、找橡皮擦、上廁所」來逃避寫作業。在尚學文教，專任導師在孩子剛入班時就會逐一矯正坐姿與握筆，讓寫字變輕鬆，專注時間自然拉長。</p>
+      <p>當孩子用錯誤力道捏筆、趴在桌上寫字時，手部肌肉 10 分鐘就會痠痛，大腦自然會用發呆、找橡皮擦來逃避寫作業。尚學專任導師在孩子剛入班時就會逐一矯正坐姿與握筆，讓寫字變輕鬆，專注時間自然拉長。</p>
 
       <h2>關鍵 2：不要一次盯整本，學會「先順序、後計時」</h2>
-      <div class="guide-box">
-        <p style="margin:0;"><strong>班內真實做法：</strong>放學回班先花 3 分鐘核對聯絡簿，把作業分成「思考型（數學、造句）」與「熟練型（生字圈詞）」，趁精神最好時先解決需要動腦的科目，並搭配靜心課堂節奏與珠心算專注力訓練，孩子就不會在書桌前空轉。</p>
+      <div class="guide-note">
+        <p style="margin:0;"><strong>班內真實做法：</strong>放學回班先花 3 分鐘核對聯絡簿，把作業分成「思考型（數學、造句）」與「熟練型（生字圈詞）」，趁精神最好時先解決需要動腦的科目，搭配珠心算專注力訓練，孩子就不會在書桌前空轉。</p>
       </div>
 
       <h2>關鍵 3：不靠大量刷評量，而是「錯題當日清零」</h2>
       <p>傳統大班常發好幾本評量狂寫，結果孩子錯了還是錯同一題。尚學堅持<strong>精緻小班逐字批改</strong>：遇到卡關的題目，老師不直接給答案，而是帶孩子重新讀題、畫出關鍵字，當天在班內把觀念弄通、訂正完成才收書包。</p>
 
-      <div class="guide-cta-row">
-        <a class="btn-mook-primary" href="./index.html#reserve"><span>👉 線上詢問名額與接送（免到班推銷）</span></a>
-        <a class="btn-mook-secondary" href="./course-abacus.html"><span>🧮 了解珠心算專注力訓練</span></a>
-        <a class="btn-mook-secondary" href="./course-after-school.html"><span>📚 了解國小課後安親</span></a>
+      <div class="guide-actions">
+        <a class="guide-btn-main" href="./index.html#reserve">⚡ 30 秒線上查詢名額與接送</a>
+        <a class="guide-btn-sub" href="./course-abacus.html">🧮 了解珠心算專注力訓練</a>
+        <a class="guide-btn-sub" href="./course-after-school.html">📚 了解國小課後安親</a>
       </div>
     </article>
   </main>
-  <div id="shared-footer-placeholder"></div>
-  <script src="./shared-navbar.js"></script>
-  <script src="./shared-footer.js"></script>
+  <div id="site-footer-container"></div>
+  <script src="./shared-navbar.js?v=20261029_drawer_close_fixed"></script>
+  <script src="./mook-ui.js?v=20260911_v10"></script>
+  <script src="./shared-footer.js?v=20261202_compact"></script>
 </body>
 </html>

@@ -633,10 +633,8 @@
       font-weight: 700;
       color: #3F4745;
       letter-spacing: 0.02em;
-      white-space: nowrap;
-      overflow: hidden;
-      text-overflow: ellipsis;
-      line-height: 1.2;
+      white-space: normal;
+      line-height: 1.35;
       flex-shrink: 0;
     }
 
@@ -2781,7 +2779,7 @@
 
             <div class="polaroid-card course-card-polaroid-side">
               <img src="./photos/course_specialties/jh_trans_focus_girl.jpg" alt="尚學國中先修英文・1200核心字彙與五大句型" loading="lazy" decoding="async"/>
-              <div class="polaroid-caption">國小升國中銜接扎根</div>
+              <div class="polaroid-caption">小六升國一銜接</div>
             </div>
           </div>
 
@@ -3169,17 +3167,17 @@
       <!-- 接送方式明確劃分卡片 (步行接送 vs 車輛接送・低調合規) -->
       <div class="escort-mook-box" id="escort">
         <div class="escort-group escort-walk">
-          <h3>🚶 專任老師親自步行帶隊導護學校</h3>
-          <p>放學準時抵達校門口整隊，由專任老師穿戴反光背心沿途安全導護帶隊步行回班：</p>
+          <h3>🚶 專任老師親自步行導護學校</h3>
+          <p>放學於校門口集合點名，由專任老師親自帶隊步行回班：</p>
           <div class="school-tags-row">
-            <span class="school-tag-pill">🏫 右昌國小（正對面靜巷・步程3-5分）</span>
-            <span class="school-tag-pill">🏫 莒光國小（老師親自帶隊步行・步程6-8分）</span>
+            <span class="school-tag-pill">🏫 右昌國小（步行約 2 分鐘）</span>
+            <span class="school-tag-pill">🏫 莒光國小（步行約 2 分鐘）</span>
           </div>
         </div>
 
         <div class="escort-group escort-bus">
           <h3>🚗 其他學區・車輛定點安全接送服務</h3>
-          <p>配合各校放學時程，由專任老師駕駛合格專屬車輛定點守候點名安全接回：</p>
+          <p>配合各校放學時程，由專任老師駕駛車輛定點守候點名接回：</p>
           <div class="school-tags-row">
             <span class="school-tag-pill bus-pill">🏫 加昌國小</span>
             <span class="school-tag-pill bus-pill">🏫 屏山國小</span>
@@ -3188,122 +3186,16 @@
           </div>
         </div>
 
-        <div class="escort-group escort-late" style="grid-column: 1 / -1; background: var(--paper-cream); border: 1px dashed var(--orange); border-radius: 12px; padding: 18px 20px; margin-top: 6px;">
-          <h4 style="font-family: 'Noto Serif TC', serif; font-size: 16px; font-weight: 800; color: var(--ink); margin: 0 0 6px; display: flex; align-items: center; gap: 8px;">
-            <span>🌙 雙薪家長安心後盾：晚間延托至 19:30 ＆ 代訂熱食晚餐服務</span>
+        <div class="escort-group escort-late" style="grid-column: 1 / -1; background: var(--paper-cream); border: 1px dashed var(--orange); border-radius: 12px; padding: 16px 20px; margin-top: 6px;">
+          <h4 style="font-family: 'Noto Serif TC', serif; font-size: 16px; font-weight: 800; color: var(--ink); margin: 0 0 6px;">
+            🌙 彈性延托至 19:30 ＆ 代訂晚餐・免註冊費透明收費
           </h4>
-          <p style="font-size: 13.5px; color: var(--ink-soft); line-height: 1.65; margin: 0;">
-            體恤下班通勤路況，常態接回至 18:30，最晚接回彈性延托至 <strong>19:30</strong>。遇突發加班致電告知，專任老師全程在班溫暖陪伴至 20:00，並提供<strong>代訂營養熱食晚餐服務</strong>，讓孩子在班準時享用熱騰騰餐點，免除家長下班備餐奔波焦慮。
+          <p style="font-size: 13.5px; color: var(--ink-soft); line-height: 1.65; margin: 0 0 8px;">
+            常態接回至 18:30，彈性延托至 <strong>19:30</strong>；無論因加班延後接回或留班加強複習，皆提供<strong>代訂晚餐服務</strong>。
           </p>
-        </div>
-
-        <!-- 互動式「學校 × 年級放學流程與免註冊費結構」檢視器 -->
-        <div class="escort-simulator-card" id="schedule-simulator" style="grid-column: 1 / -1; background: #fffdf8; border: 2px solid var(--ink); border-radius: 14px; padding: 22px 24px; margin-top: 10px; box-shadow: 4px 4px 0 rgba(35, 31, 32, 0.08);">
-          <div style="display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:8px; margin-bottom:14px;">
-            <div>
-              <span style="display:inline-block; font-size:11px; font-weight:800; letter-spacing:0.08em; background:var(--orange); color:#fff; padding:3px 10px; border-radius:999px; margin-bottom:6px;">30 秒模擬孩子的尚學日常</span>
-              <h4 style="font-family:'Noto Serif TC', serif; font-size:18px; font-weight:900; color:var(--ink); margin:0;">🧭 點選學校與年級：立即看放學流程與透明收費組成</h4>
-            </div>
-            <span style="font-size:12.5px; font-weight:700; color:#2b6cb0; background:#ebf8ff; border:1px solid #bee3f8; padding:4px 12px; border-radius:999px;">✨ 尚學堅持：免註冊費・無隱藏雜費</span>
-          </div>
-
-          <div style="display:grid; gap:12px; margin-bottom:16px;">
-            <div>
-              <div style="font-size:12.5px; font-weight:700; color:var(--ink-soft); margin-bottom:6px;">① 選擇就讀國小：</div>
-              <div class="sim-pills-row" id="sim-school-pills" style="display:flex; flex-wrap:wrap; gap:8px;">
-                <button type="button" class="sim-pill active" data-school="右昌國小" style="cursor:pointer; padding:6px 14px; border-radius:999px; border:1.5px solid var(--ink); background:var(--ink); color:#fff; font-size:13px; font-weight:700;">右昌國小</button>
-                <button type="button" class="sim-pill" data-school="莒光國小" style="cursor:pointer; padding:6px 14px; border-radius:999px; border:1.5px solid #cbd5e0; background:#fff; color:var(--ink); font-size:13px; font-weight:700;">莒光國小</button>
-                <button type="button" class="sim-pill" data-school="加昌國小" style="cursor:pointer; padding:6px 14px; border-radius:999px; border:1.5px solid #cbd5e0; background:#fff; color:var(--ink); font-size:13px; font-weight:700;">加昌國小</button>
-                <button type="button" class="sim-pill" data-school="屏山國小" style="cursor:pointer; padding:6px 14px; border-radius:999px; border:1.5px solid #cbd5e0; background:#fff; color:var(--ink); font-size:13px; font-weight:700;">屏山國小</button>
-                <button type="button" class="sim-pill" data-school="援中國小" style="cursor:pointer; padding:6px 14px; border-radius:999px; border:1.5px solid #cbd5e0; background:#fff; color:var(--ink); font-size:13px; font-weight:700;">援中國小</button>
-                <button type="button" class="sim-pill" data-school="油廠國小" style="cursor:pointer; padding:6px 14px; border-radius:999px; border:1.5px solid #cbd5e0; background:#fff; color:var(--ink); font-size:13px; font-weight:700;">油廠國小</button>
-              </div>
-            </div>
-            <div>
-              <div style="font-size:12.5px; font-weight:700; color:var(--ink-soft); margin-bottom:6px;">② 選擇年級階段：</div>
-              <div class="sim-pills-row" id="sim-grade-pills" style="display:flex; flex-wrap:wrap; gap:8px;">
-                <button type="button" class="sim-pill active" data-grade="低年級（小一、小二）" style="cursor:pointer; padding:6px 14px; border-radius:999px; border:1.5px solid var(--ink); background:var(--ink); color:#fff; font-size:13px; font-weight:700;">低年級（小一、小二）</button>
-                <button type="button" class="sim-pill" data-grade="中年級（小三、小四）" style="cursor:pointer; padding:6px 14px; border-radius:999px; border:1.5px solid #cbd5e0; background:#fff; color:var(--ink); font-size:13px; font-weight:700;">中年級（小三、小四）</button>
-                <button type="button" class="sim-pill" data-grade="高年級（小五、小六）" style="cursor:pointer; padding:6px 14px; border-radius:999px; border:1.5px solid #cbd5e0; background:#fff; color:var(--ink); font-size:13px; font-weight:700;">高年級（小五、小六）</button>
-              </div>
-            </div>
-          </div>
-
-          <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(260px, 1fr)); gap:14px;">
-            <div id="sim-timeline-box" style="background:var(--paper-cream); border:1px solid #e2d9c8; border-radius:10px; padding:14px 16px;">
-              <div style="font-weight:800; font-size:14px; color:var(--ink); margin-bottom:8px;">🕒 放學後每日真實節奏</div>
-              <ul id="sim-timeline-list" style="margin:0; padding-left:18px; font-size:13px; line-height:1.75; color:var(--ink-soft);"></ul>
-            </div>
-            <div style="background:#f8fafc; border:1px solid #cbd5e0; border-radius:10px; padding:14px 16px; display:flex; flex-direction:column; justify-content:space-between;">
-              <div>
-                <div style="font-weight:800; font-size:14px; color:var(--ink); margin-bottom:8px;">🧾 透明收費結構（免註冊費）</div>
-                <ul style="margin:0; padding-left:18px; font-size:13px; line-height:1.75; color:var(--ink-soft);">
-                  <li><strong>免收註冊費</strong>：無入學押金與額外名目費用</li>
-                  <li><strong>項目 ① 安親課輔</strong>：含導護／專車接送、常規訓練、作業逐字批改</li>
-                  <li><strong>項目 ② 每學期教材費</strong>：依年級實際使用評量與講義實報</li>
-                  <li><strong>項目 ③ 安親以外選修課程</strong>：僅於加選珠心算／美語等課程時另計</li>
-                </ul>
-              </div>
-              <div style="margin-top:12px;">
-                <a href="#reserve" style="display:inline-block; font-size:13px; font-weight:800; color:#fff; background:var(--orange); padding:8px 16px; border-radius:8px; text-decoration:none;">👉 查詢該校年級剩餘名額與接送時間</a>
-              </div>
-            </div>
-          </div>
-          <script>
-            (function() {
-              var selectedSchool = '右昌國小';
-              var selectedGrade = '低年級（小一、小二）';
-              var walkSchools = { '右昌國小': '校門正對面靜巷・專任老師穿反光背心步行導護（3–5 分鐘回班）', '莒光國小': '校門口集合點名・專任老師步行導護安全帶隊回班（6–8 分鐘）' };
-              var gradeSteps = {
-                '低年級（小一、小二）': [
-                  '半天／全天彈性銜接：導師確認聯絡簿與書包整理',
-                  '靜心寫作業：一對一矯正握筆姿勢、坐姿與國語筆順字跡',
-                  '午後點心充電 ＋ 重點單元觀念引導（不盲目刷題）',
-                  '18:00–18:30 常態接回（可彈性延托至 19:30 並代訂熱食晚餐）'
-                ],
-                '中年級（小三、小四）': [
-                  '16:00 放學回班：自主核對聯絡簿與當日作業清單',
-                  '靜心課堂：數學計算過程逐題檢核、國語閱讀理解拆解',
-                  '錯題當日訂正簽名 ＋ 銜接珠心算／兒童美語等選修時段',
-                  '18:00–18:30 常態接回（可彈性延托至 19:30 並代訂熱食晚餐）'
-                ],
-                '高年級（小五、小六）': [
-                  '16:00 放學回班：培養自主時間管理與進度規劃',
-                  '素養長文與數理邏輯深化：針對段考重點盲點個別點撥',
-                  '可無縫銜接國中先修英文／文法閱讀／GEPT 英檢進階班',
-                  '18:00–18:30 常態接回（可彈性延托至 19:30 並代訂熱食晚餐）'
-                ]
-              };
-              function render() {
-                var pickup = walkSchools[selectedSchool] || (selectedSchool + '校門定點守候・專任老師駕駛合格專屬車輛點名接回');
-                var list = document.getElementById('sim-timeline-list');
-                if (!list) return;
-                var items = ['<strong>接送安排（' + selectedSchool + '）</strong>：' + pickup].concat(gradeSteps[selectedGrade] || []);
-                list.innerHTML = items.map(function(t) { return '<li>' + t + '</li>'; }).join('');
-              }
-              function bindGroup(containerId, attr, onSelect) {
-                var wrap = document.getElementById(containerId);
-                if (!wrap) return;
-                wrap.addEventListener('click', function(e) {
-                  var btn = e.target.closest('button[' + attr + ']');
-                  if (!btn) return;
-                  wrap.querySelectorAll('button').forEach(function(b) {
-                    b.style.background = '#fff';
-                    b.style.color = 'var(--ink)';
-                    b.style.borderColor = '#cbd5e0';
-                  });
-                  btn.style.background = 'var(--ink)';
-                  btn.style.color = '#fff';
-                  btn.style.borderColor = 'var(--ink)';
-                  onSelect(btn.getAttribute(attr));
-                  render();
-                });
-              }
-              bindGroup('sim-school-pills', 'data-school', function(v) { selectedSchool = v; });
-              bindGroup('sim-grade-pills', 'data-grade', function(v) { selectedGrade = v; });
-              render();
-            })();
-          </script>
+          <p style="font-size: 13.5px; color: var(--ink); font-weight: 700; margin: 0;">
+            ✨ 收費透明：免收註冊費，僅包含「安親課輔 ＋ 每學期教材費 ＋（若有參加）安親以外選修課程」，無隱藏雜費。
+          </p>
         </div>
       </div>
     </section>
@@ -3323,8 +3215,8 @@
       <div class="summer-polaroids-row">
         <div class="polaroid-card summer-polaroid-item">
           <div class="washi-tape washi-tape-orange" style="top:-8px; left:20px;"></div>
-          <img src="./photos/curated_mook/hero_expo_speaker.jpg" alt="博覽會發表" loading="lazy"/>
-          <div class="polaroid-caption">博覽會自信發表研究</div>
+          <img src="./photos/august/aug_expo_2.jpg" alt="博覽會成果市集" loading="lazy"/>
+          <div class="polaroid-caption">博覽會成果市集</div>
         </div>
 
         <div class="polaroid-card summer-polaroid-item">
@@ -3580,52 +3472,107 @@
           </div>
         </div>
 
-        <div style="display:flex; flex-wrap:wrap; gap:12px; justify-content:center; align-items:center;">
-          <a class="btn-mook-ticket" href="https://docs.google.com/forms/d/e/1FAIpQLSc1BAJFgODdtTjtbdpeRYENubrBgTyIlZJ-Ar8qF0plnQbIKA/viewform" target="_blank" rel="noopener noreferrer">
-            <span>👉 線上問名額／預約到班表單</span>
-          </a>
-          <a class="btn-mook-secondary" href="tel:073646570" style="padding:12px 20px;">
-            <span>📞 立即撥打 07-364-6570</span>
-          </a>
-        </div>
-        <div style="font-size: 12px; color: var(--ink-soft); opacity: 0.85; margin-top: 10px; line-height: 1.5;">
-          ※ 送出表單後我們將於 1 個工作天內由專人電話聯繫回覆；若選擇到班了解，導師將依孩子學校年級為您說明作息與課程安排。
-        </div>
+        <!-- 30 秒極簡回電表單（免跳轉，自動寫入 Google 表單後台） -->
+        <form id="quick-lead-form" style="max-width:520px; margin:16px auto 0; text-align:left; background:var(--paper-cream); border:1.5px solid var(--ink); border-radius:12px; padding:18px 20px;">
+          <div style="font-size:13.5px; font-weight:800; color:var(--ink); margin-bottom:12px; text-align:center;">⚡ 30 秒免跳轉・留下聯絡方式由專人回電說明</div>
+          <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(180px, 1fr)); gap:10px; margin-bottom:10px;">
+            <div>
+              <label for="ql-name" style="display:block; font-size:12px; font-weight:700; color:var(--ink-soft); margin-bottom:4px;">家長稱呼 *</label>
+              <input id="ql-name" type="text" required placeholder="例如：陳媽媽 / 林先生" style="width:100%; box-sizing:border-box; padding:9px 11px; border:1.5px solid #cbd5e0; border-radius:8px; font-size:14px; background:#fff;"/>
+            </div>
+            <div>
+              <label for="ql-phone" style="display:block; font-size:12px; font-weight:700; color:var(--ink-soft); margin-bottom:4px;">聯絡電話 *</label>
+              <input id="ql-phone" type="tel" required placeholder="09xx-xxx-xxx" style="width:100%; box-sizing:border-box; padding:9px 11px; border:1.5px solid #cbd5e0; border-radius:8px; font-size:14px; background:#fff;"/>
+            </div>
+          </div>
+          <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(180px, 1fr)); gap:10px; margin-bottom:14px;">
+            <div>
+              <label for="ql-school" style="display:block; font-size:12px; font-weight:700; color:var(--ink-soft); margin-bottom:4px;">就讀國小（選填）</label>
+              <select id="ql-school" style="width:100%; box-sizing:border-box; padding:9px 10px; border:1.5px solid #cbd5e0; border-radius:8px; font-size:14px; background:#fff;">
+                <option value="右昌國小">右昌國小（步行約2分）</option>
+                <option value="莒光國小">莒光國小（步行約2分）</option>
+                <option value="加昌國小">加昌國小（車輛接送）</option>
+                <option value="屏山國小">屏山國小（車輛接送）</option>
+                <option value="援中國小">援中國小（車輛接送）</option>
+                <option value="油廠國小">油廠國小（車輛接送）</option>
+                <option value="其他學校 / 幼兒園">其他學校 / 幼兒園</option>
+              </select>
+            </div>
+            <div>
+              <label for="ql-grade" style="display:block; font-size:12px; font-weight:700; color:var(--ink-soft); margin-bottom:4px;">孩子年級 *</label>
+              <select id="ql-grade" required style="width:100%; box-sizing:border-box; padding:9px 10px; border:1.5px solid #cbd5e0; border-radius:8px; font-size:14px; background:#fff;">
+                <option value="大班畢業升小一">大班 / 升小一</option>
+                <option value="國小一、二年級" selected>國小一、二年級</option>
+                <option value="國小三、四年級">國小三、四年級</option>
+                <option value="國小五、六年級">國小五、六年級</option>
+                <option value="國中">國中</option>
+              </select>
+            </div>
+          </div>
+          <div style="display:flex; flex-wrap:wrap; gap:10px; justify-content:center;">
+            <button type="submit" id="ql-submit-btn" class="btn-mook-ticket" style="width:100%; justify-content:center; border:none; cursor:pointer;">
+              <span>👉 一鍵送出・專人回電說明名額與接送</span>
+            </button>
+          </div>
+          <div id="ql-success" style="display:none; margin-top:12px; padding:12px 14px; background:#f0fff4; border:1.5px solid #68d391; border-radius:8px; color:#22543d; font-size:13.5px; font-weight:700; text-align:center;">
+            ✅ 已收到您的查詢！我們將於 1 個工作天內（11:30–19:30）致電聯繫您。
+          </div>
+        </form>
 
-        <div style="margin-top: 14px;">
-          <button class="btn-toggle-embed" id="toggle-embed-form" type="button">▼ 或點此展開表單在頁面內填寫</button>
+        <div style="display:flex; flex-wrap:wrap; gap:12px; justify-content:center; align-items:center; margin-top:14px;">
+          <a class="btn-mook-secondary" href="tel:073646570" style="padding:10px 18px; font-size:13.5px;">
+            <span>📞 平日 11:30–19:30 直撥 07-364-6570</span>
+          </a>
+          <a href="https://docs.google.com/forms/d/e/1FAIpQLSc1BAJFgODdtTjtbdpeRYENubrBgTyIlZJ-Ar8qF0plnQbIKA/viewform" target="_blank" rel="noopener noreferrer" style="font-size:12.5px; color:var(--ink-soft); text-decoration:underline;">
+            或填寫完整詳細問卷 ↗
+          </a>
         </div>
-
-        <div class="mook-embed-container" id="iframe-box">
-          <iframe 
-            src="https://docs.google.com/forms/d/e/1FAIpQLSc1BAJFgODdtTjtbdpeRYENubrBgTyIlZJ-Ar8qF0plnQbIKA/viewform?embedded=true" 
-            loading="lazy">
-            載入預約表單中...
-          </iframe>
-        </div>
+        <script>
+          (function() {
+            var form = document.getElementById('quick-lead-form');
+            if (!form) return;
+            form.addEventListener('submit', function(e) {
+              e.preventDefault();
+              var name = document.getElementById('ql-name').value.trim();
+              var phone = document.getElementById('ql-phone').value.trim();
+              var school = document.getElementById('ql-school').value;
+              var grade = document.getElementById('ql-grade').value;
+              if (!name || !phone) return;
+              var btn = document.getElementById('ql-submit-btn');
+              btn.disabled = true;
+              btn.innerHTML = '<span>送出中...</span>';
+              var fd = new FormData();
+              fd.append('entry.1074543412', '待確認（官網極簡預約）');
+              fd.append('entry.219967263', school);
+              fd.append('entry.1985634940', grade);
+              fd.append('entry.2119647159', '尚未確定，想先了解適合的班別');
+              fd.append('entry.1383853819', '作業需要協助');
+              fd.append('entry.981478918', name);
+              fd.append('entry.581984361', '電話');
+              fd.append('entry.697388665', '聯絡電話：' + phone + '（官網30秒極簡預約）');
+              fd.append('entry.2017729759', 'Google');
+              fetch('https://docs.google.com/forms/d/e/1FAIpQLSc1BAJFgODdtTjtbdpeRYENubrBgTyIlZJ-Ar8qF0plnQbIKA/formResponse', {
+                method: 'POST', mode: 'no-cors', body: fd
+              }).finally(function() {
+                if (typeof gtag === 'function') gtag('event', 'generate_lead', { school: school, grade: grade });
+                if (typeof fbq === 'function') fbq('track', 'Lead');
+                btn.style.display = 'none';
+                document.getElementById('ql-success').style.display = 'block';
+              });
+            });
+          })();
+        </script>
       </div>
     </section>
 
     <!-- =========================================================
-         楠梓家長實務專欄（在地 SEO 指南）
+         楠梓家長實務專欄（精簡單行導流入口）
          ========================================================= -->
-    <section class="faq-mook-section" id="local-guides" style="padding-bottom: 12px;">
-      <div class="mook-section-header">
-        <div class="mook-badge">LOCAL GUIDES</div>
-        <h2 class="mook-section-title">楠梓家長實務專欄</h2>
-        <p class="mook-section-subtitle">針對右昌、莒光、加昌學區放學接送與國小習慣養成的真實經驗整理。</p>
-      </div>
-      <div style="max-width: 960px; margin: 0 auto; display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 16px;">
-        <a href="./guide-nanzi-afterschool.html" style="display:block; background:#fffdf8; border:2px solid var(--ink); border-radius:12px; padding:18px 20px; text-decoration:none; color:var(--ink); box-shadow:3px 3px 0 rgba(35,31,32,0.08);">
-          <div style="font-size:12px; font-weight:800; color:var(--orange); margin-bottom:6px;">📍 學區接送與挑選指南</div>
-          <div style="font-family:'Noto Serif TC',serif; font-size:16px; font-weight:800; line-height:1.45; margin-bottom:6px;">右昌、莒光、加昌國小放學接送怎麼安排？楠梓雙薪家庭挑選安親班 4 大標準</div>
-          <div style="font-size:13px; color:var(--ink-soft);">步行導護 vs 專車動線・作業批改深度・免註冊費透明收費 →</div>
-        </a>
-        <a href="./guide-homework-focus.html" style="display:block; background:#fffdf8; border:2px solid var(--ink); border-radius:12px; padding:18px 20px; text-decoration:none; color:var(--ink); box-shadow:3px 3px 0 rgba(35,31,32,0.08);">
-          <div style="font-size:12px; font-weight:800; color:var(--orange); margin-bottom:6px;">✏️ 學習常規與專注力</div>
-          <div style="font-family:'Noto Serif TC',serif; font-size:16px; font-weight:800; line-height:1.45; margin-bottom:6px;">低年級寫作業拖拉、小二升小三成績下滑？楠梓資深導師拆解 3 個習慣關鍵</div>
-          <div style="font-size:13px; color:var(--ink-soft);">握筆坐姿矯正・聯絡簿順序拆解・錯題當日清零 →</div>
-        </a>
+    <section id="local-guides" style="max-width:960px; margin: 0 auto 12px; padding: 0 20px;">
+      <div style="background:#fffdf8; border:1.5px solid #cbd5e0; border-radius:10px; padding:12px 16px; display:flex; flex-wrap:wrap; align-items:center; justify-content:center; gap:10px 18px; font-size:13.5px;">
+        <strong style="color:var(--ink);">📖 楠梓家長實務專欄：</strong>
+        <a href="./guide-nanzi-afterschool.html" style="color:var(--orange); font-weight:700; text-decoration:underline;">右昌・莒光・加昌放學接送與安親挑選 4 大標準 ↗</a>
+        <a href="./guide-homework-focus.html" style="color:var(--orange); font-weight:700; text-decoration:underline;">低年級寫作業拖拉與小三成績斷層解法 ↗</a>
       </div>
     </section>
 
@@ -3662,8 +3609,8 @@
           <h4>請問放學接送涵蓋哪些學校？如何確保孩子的交通安全？</h4>
           <div class="faq-answer">
             <p><strong>學區分流安全導護，讓家長無後顧之憂！</strong> 尚學核心服務高雄楠梓六所國小學區：</p>
-            <p>① <strong>步行導護學區</strong>：右昌國小（步程 3-5 分鐘，校舍正對面靜巷）、莒光國小（步程 6-8 分鐘），放學由專任老師穿戴反光背心親自校門集合點名、路口導護安全帶隊回班。<br>
-            ② <strong>專車接送學區</strong>：加昌國小、屏山國小、援中國小、油廠國小，配合各校放學鐘響，由專任老師駕駛合格專屬車輛定點守候點名接回。若遇放學延遲或突發路況，即時通報並全程守護。</p>
+            <p>① <strong>步行導護學區</strong>：右昌國小、莒光國小，由專任老師於校門口點名集合，步行約 2 分鐘安全回班。<br>
+            ② <strong>專車接送學區</strong>：加昌國小、屏山國小、援中國小、油廠國小，配合各校放學鐘響，由專任老師駕駛車輛定點點名接回。</p>
           </div>
         </div>
 
@@ -3769,7 +3716,7 @@
     window.sangSuehNavbarOptions = {
       topNotice: {
         show: true,
-        text: '🎒 尚學文教・2026全方位招生中｜堅持精緻小班制・右昌/莒光/加昌學區安心接送',
+        text: '🎒 尚學文教・2027寒假×115下學期招生中｜右昌/莒光/加昌學區接送',
         linkText: '線上預約參觀 →',
         linkHref: 'https://docs.google.com/forms/d/e/1FAIpQLSc1BAJFgODdtTjtbdpeRYENubrBgTyIlZJ-Ar8qF0plnQbIKA/viewform'
       },
