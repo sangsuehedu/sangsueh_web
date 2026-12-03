@@ -167,6 +167,51 @@
       color: var(--ink-soft);
       line-height: 1.5;
     }
+
+    .campus-gallery-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 28px;
+    }
+
+    @media (max-width: 960px) {
+      .campus-gallery-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 22px;
+      }
+    }
+
+    @media (max-width: 600px) {
+      .campus-gallery-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+      }
+    }
+
+    .campus-card-img {
+      width: 100%;
+      aspect-ratio: 4 / 3;
+      object-fit: cover;
+      border-radius: 4px;
+      display: block;
+    }
+
+    .campus-group-header {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin: 0 0 22px;
+    }
+
+    .campus-group-pill {
+      display: inline-flex;
+      align-items: center;
+      padding: 5px 14px;
+      border-radius: 999px;
+      font-size: 13px;
+      font-weight: 800;
+      letter-spacing: 0.04em;
+    }
   </style>
 
   <!-- Google tag (gtag.js) - GA4 -->
@@ -394,6 +439,90 @@
           </div>
         </article>
 
+      </div>
+    </section>
+
+    <!-- ========================================================
+         班舍空間與安全實景巡禮 (Campus & Safety Gallery)
+         ======================================================== -->
+    <section id="campus-tour" style="padding: 74px 6vw 84px; background: #FFFFFF; border-top: 1px dashed var(--border-dashed); border-bottom: 1px dashed var(--border-dashed);">
+      <div style="max-width: 1120px; margin: 0 auto;">
+        <div class="mook-section-header" style="text-align: center; margin-bottom: 48px;">
+          <div class="mook-badge" style="background: var(--green-mid, #477B65);">
+            <span>CAMPUS TOUR</span>
+            <span class="year">• 一至三樓班舍實景與安全設施</span>
+          </div>
+          <h2 class="mook-section-title">走進尚學教室：明亮採光、分齡空間與安全把關</h2>
+          <p class="mook-section-subtitle" style="margin: 0 auto;">
+            全棟實景拍攝，從一樓接待櫃檯、二樓與三樓各科分班教室，到防焰窗簾、防火門橫桿與避難動線，每個日常細節都經得起檢視。
+          </p>
+        </div>
+
+        <div class="campus-group-header">
+          <span class="campus-group-pill" style="background: #EBF2EC; color: #35634F;">一至三樓｜教室與接待空間</span>
+        </div>
+
+        <div class="campus-gallery-grid" style="margin-bottom: 52px;">
+          <div class="polaroid-card">
+            <div class="washi-tape washi-tape-orange" style="top:-10px; left:24px; width:64px;"></div>
+            <img class="campus-card-img" src="./photos/curated_mook/facility_1f_counter.jpg" alt="尚學文教一樓接待櫃檯實景" loading="lazy"/>
+            <div class="polaroid-caption">一樓接待櫃檯・家長接送與課務諮詢窗口</div>
+          </div>
+
+          <div class="polaroid-card">
+            <div class="washi-tape washi-tape-yellow" style="top:-10px; right:24px; width:64px;"></div>
+            <img class="campus-card-img" src="./photos/curated_mook/facility_2f_large.jpg" alt="尚學文教二樓大教室實木課桌椅實景" loading="lazy"/>
+            <div class="polaroid-caption">二樓大教室・實木課桌椅與 PBL 探究空間</div>
+          </div>
+
+          <div class="polaroid-card">
+            <div class="washi-tape washi-tape-green" style="top:-10px; left:28px; width:64px;"></div>
+            <img class="campus-card-img" src="./photos/curated_mook/facility_2f_small.jpg" alt="尚學文教二樓小教室雙面採光實景" loading="lazy"/>
+            <div class="polaroid-caption">二樓小教室・雙面採光與小班精熟輔導</div>
+          </div>
+
+          <div class="polaroid-card">
+            <div class="washi-tape washi-tape-green" style="top:-10px; right:28px; width:64px;"></div>
+            <img class="campus-card-img" src="./photos/curated_mook/facility_3f_a_care.jpg" alt="尚學文教三樓安親教室實景" loading="lazy"/>
+            <div class="polaroid-caption">三樓教室 A（安親）・整潔寬敞的課後自習環境</div>
+          </div>
+
+          <div class="polaroid-card">
+            <div class="washi-tape washi-tape-orange" style="top:-10px; left:24px; width:64px;"></div>
+            <img class="campus-card-img" src="./photos/curated_mook/facility_3f_b_english.jpg" alt="尚學文教三樓英文教室實景" loading="lazy"/>
+            <div class="polaroid-caption">三樓教室 B（英文）・小班互動式英語空間</div>
+          </div>
+
+          <div class="polaroid-card">
+            <div class="washi-tape washi-tape-yellow" style="top:-10px; right:24px; width:64px;"></div>
+            <img class="campus-card-img" src="./photos/curated_mook/facility_3f_c_abacus.jpg" alt="尚學文教三樓心算教室實景" loading="lazy"/>
+            <div class="polaroid-caption">三樓教室 C（心算）・專注沉靜的珠心算教室</div>
+          </div>
+        </div>
+
+        <div class="campus-group-header">
+          <span class="campus-group-pill" style="background: #FAF2D2; color: #9E7818;">公安消防｜合規安全與逃生設備</span>
+        </div>
+
+        <div class="campus-gallery-grid">
+          <div class="polaroid-card">
+            <div class="washi-tape washi-tape-yellow" style="top:-10px; left:24px; width:64px;"></div>
+            <img class="campus-card-img" src="./photos/curated_mook/facility_safety_fire_door.jpg" alt="防火安全門防推壓橫桿與定期檢修滅火器" loading="lazy"/>
+            <div class="polaroid-caption">防火安全門・防推壓安全橫桿與滅火器配置</div>
+          </div>
+
+          <div class="polaroid-card">
+            <div class="washi-tape washi-tape-green" style="top:-10px; right:24px; width:64px;"></div>
+            <img class="campus-card-img" src="./photos/curated_mook/facility_safety_stairs.jpg" alt="樓梯防滑止滑條與避難方向 EXIT 標示" loading="lazy"/>
+            <div class="polaroid-caption">樓梯動線・防滑止滑條與清晰避難方向標示</div>
+          </div>
+
+          <div class="polaroid-card">
+            <div class="washi-tape washi-tape-orange" style="top:-10px; left:24px; width:64px;"></div>
+            <img class="campus-card-img" src="./photos/curated_mook/facility_safety_curtain.jpg" alt="全班舍採用合格防焰遮光窗簾" loading="lazy"/>
+            <div class="polaroid-caption">防焰窗簾・全班舍採用合格防焰遮光窗簾</div>
+          </div>
+        </div>
       </div>
     </section>
 
