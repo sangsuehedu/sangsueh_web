@@ -714,152 +714,49 @@
       margin: 0;
     }
 
-    /* HERO 區塊（30 週年旗艦視覺影片首屏） */
+    /* HERO 區塊 */
     .hero-mook {
-      padding: 24px 5vw 42px;
-      background: radial-gradient(circle at 90% 12%, rgba(232, 201, 104, 0.22) 0%, transparent 42%),
+      padding: 50px 6vw 80px;
+      background: radial-gradient(circle at 90% 12%, rgba(232, 201, 104, 0.28) 0%, transparent 42%),
+                  radial-gradient(circle at 8% 85%, rgba(71, 123, 101, 0.15) 0%, transparent 45%),
                   var(--paper);
       border-bottom: 2px dashed var(--border-dashed);
       position: relative;
     }
-    .hero-video-stage {
+    .hero-mook-grid {
       max-width: 1240px;
       margin: 0 auto;
-      position: relative;
-      border-radius: 22px;
-      overflow: hidden;
-      min-height: 540px;
-      display: flex;
-      align-items: flex-end;
-      background: #FAF6EE;
-      box-shadow: 0 20px 48px rgba(20, 32, 28, 0.14);
-      border: 2px solid rgba(232, 201, 104, 0.65);
-    }
-    .hero-video-bg {
-      position: absolute;
-      inset: 0;
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-      z-index: 0;
-    }
-    .hero-video-scrim {
-      position: absolute;
-      inset: 0;
-      background: linear-gradient(180deg, rgba(20, 32, 28, 0) 0%, rgba(20, 32, 28, 0) 48%, rgba(20, 32, 28, 0.78) 100%);
-      z-index: 1;
-    }
-    .hero-video-content {
-      position: relative;
-      z-index: 2;
-      padding: 36px 48px 34px;
-      width: 100%;
-      max-width: 820px;
-      color: #FFFDF8;
-    }
-    .hero-30-badge {
-      display: inline-flex;
-      flex-wrap: wrap;
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: 40px;
       align-items: center;
-      gap: 8px;
-      background: rgba(232, 201, 104, 0.92);
-      border: 1px solid #FFFDF8;
-      color: #1C2B24;
-      padding: 6px 14px;
-      border-radius: 999px;
-      font-size: 12.5px;
-      font-weight: 900;
-      letter-spacing: 0.03em;
-      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.18);
     }
     .hero-mook-title {
       font-family: 'Noto Serif TC', serif;
-      font-size: clamp(26px, 3.4vw, 44px);
+      font-size: clamp(32px, 4vw, 54px);
       font-weight: 900;
       line-height: 1.25;
-      color: #FFFFFF;
+      color: var(--ink);
       margin: 12px 0 18px;
-      letter-spacing: -0.01em;
-      text-shadow: 0 2px 16px rgba(0, 0, 0, 0.55);
+      letter-spacing: -0.02em;
     }
     .hero-mook-title span.highlight {
-      color: #F6D878;
-      background: none;
-      display: inline-block;
+      color: var(--orange);
+      background: linear-gradient(180deg, transparent 65%, var(--yellow-light) 65%);
+      display: inline;
     }
     .hero-mook-desc {
-      font-size: 15.5px;
-      line-height: 1.75;
-      color: rgba(255, 253, 248, 0.92);
+      font-size: 16px;
+      line-height: 1.85;
+      color: var(--ink-soft);
       max-width: 580px;
-      margin-bottom: 26px;
+      margin-bottom: 30px;
     }
     .hero-mook-actions {
       display: flex;
       flex-wrap: wrap;
       gap: 14px;
-    }
-    .hero-video-pill {
-      position: absolute;
-      right: 18px;
-      bottom: 16px;
-      z-index: 2;
-      background: rgba(20, 32, 28, 0.72);
-      color: #F6DF92;
-      border: 1px solid rgba(232, 201, 104, 0.4);
-      padding: 6px 12px;
-      border-radius: 999px;
-      font-size: 12px;
-      font-weight: 700;
-      backdrop-filter: blur(6px);
-      -webkit-backdrop-filter: blur(6px);
-    }
-    .hero-stamps-wrap {
-      max-width: 1240px;
-      margin: 22px auto 0;
-    }
-    .hero-stamps-wrap .hero-stamps-bar {
-      display: grid;
-      grid-template-columns: repeat(4, 1fr);
-      gap: 14px;
-    }
-    .concept-philosophy-banner {
-      max-width: 1240px;
-      margin: 0 auto 40px;
-      display: grid;
-      grid-template-columns: 1.15fr 0.85fr;
-      gap: 36px;
-      align-items: center;
-      background: #FFFDF8;
-      border: 1.5px solid var(--border-ink);
-      border-radius: 18px;
-      padding: 32px 36px;
-      box-shadow: 6px 6px 0 rgba(201, 109, 69, 0.14);
-    }
-    .campus-tour-strip {
-      max-width: 1240px;
-      margin: 0 auto;
-      display: flex;
-      gap: 16px;
-      overflow-x: auto;
-      padding: 8px 4px 18px;
-      scroll-snap-type: x mandatory;
-      -webkit-overflow-scrolling: touch;
-    }
-    .campus-tour-card {
-      flex: 0 0 250px;
-      scroll-snap-align: start;
-      border-radius: 14px;
-      overflow: hidden;
-      background: #14201C;
-      box-shadow: 0 8px 22px rgba(20, 32, 28, 0.12);
-      border: 1px solid rgba(28, 43, 36, 0.12);
-    }
-    .campus-tour-card img {
-      width: 100%;
-      aspect-ratio: 4 / 5;
-      object-fit: cover;
-      display: block;
+      margin-bottom: 36px;
     }
     .btn-mook-primary {
       background: var(--ink);
@@ -2037,11 +1934,8 @@
     @media (max-width: 900px) {
       .mook-nav { display: none; }
       .mobile-header-actions { display: flex; align-items: center; gap: 8px; }
-      .hero-video-stage { min-height: 430px; border-radius: 16px; }
-      .hero-video-content { padding: 24px 18px 22px; }
-      .hero-video-scrim { background: linear-gradient(180deg, rgba(20, 32, 28, 0) 0%, rgba(20, 32, 28, 0) 42%, rgba(20, 32, 28, 0.82) 100%); }
-      .hero-stamps-wrap .hero-stamps-bar { grid-template-columns: repeat(2, 1fr); }
-      .concept-philosophy-banner { grid-template-columns: 1fr; padding: 24px 18px; gap: 24px; }
+      .hero-mook-grid { grid-template-columns: 1fr; gap: 30px; }
+      .hero-stamps-bar { grid-template-columns: repeat(2, 1fr); }
       .notebook-sheets-grid { grid-template-columns: 1fr; gap: 18px; }
       
       /* 手機版便箋卡片精準緊湊化：上排橫跨、下排並排 */
@@ -2338,86 +2232,82 @@
          HERO SECTION: 日系 Mook 封面特輯排版（無人臉專注真實照片）
          ========================================================= -->
     <section class="hero-mook" id="top">
-      <div class="hero-video-stage">
-        <video class="hero-video-bg" autoplay muted loop playsinline preload="metadata" poster="./photos/hero/sangsueh_30years_poster.jpg">
-          <source src="./photos/hero/sangsueh_30years_hero.mp4" type="video/mp4" />
-        </video>
-        <div class="hero-video-scrim"></div>
-        <div class="hero-video-content">
-          <div class="hero-30-badge">
-            <span>高雄市教育局立案・深耕楠梓 30 年｜右昌・莒光・加昌</span>
+      <div class="hero-mook-grid">
+        <!-- 左欄：主標題與招生專題 -->
+        <div>
+          <div class="mook-badge">
+            <span>SPECIAL ISSUE</span>
+            <span class="year">2027 寒假 × 115 下學期</span>
+            <span>・ 右昌・莒光導護 / 加昌・屏山・援中・油廠專車</span>
           </div>
 
           <h1 class="hero-mook-title">
-            深耕楠梓 30 年｜<span class="highlight">精緻小班・多元探索・安心接送</span>
+            專注常規勝過考卷刷題・<br>
+            <span class="highlight">從邏輯本質學會思考</span>
           </h1>
 
+          <p class="hero-mook-desc">
+            深耕高雄楠梓三十載、教育局立案精緻小班教學！由全職專任師資親自帶班，堅持放學作業當日完成、坐姿握筆逐字批改與生活常規訓練，結合珠心算邏輯與生活美語，讓孩子每天扎實進步、家長下班真正安心。
+          </p>
+
           <div class="hero-mook-actions">
-            <button type="button" class="btn-mook-primary open-quick-lead-modal" style="padding:13px 22px; font-size:14.5px; border:none; cursor:pointer; background:#C96D45; box-shadow: 4px 4px 0 #E8C968;">
+            <button type="button" class="btn-mook-primary open-quick-lead-modal" style="padding:12px 20px; font-size:14.5px; border:none; cursor:pointer;">
               <span>⚡ 30 秒線上問名額與接送</span>
             </button>
-            <a class="btn-mook-secondary" href="tel:073646570" style="padding:12px 18px; font-size:14.5px; background:rgba(255,253,248,0.96); color:#1C2B24;">
-              <span>📞 07-364-6570</span>
+            <a class="btn-mook-secondary" href="tel:073646570" style="padding:11px 18px; font-size:14.5px;">
+              <span>📞 07-364-6570 電話諮詢</span>
             </a>
           </div>
-        </div>
-        <div class="hero-video-pill">🎬 尚學 30 週年實景巡禮</div>
-      </div>
 
-      <!-- 4 組印章信任標籤 -->
-      <div class="hero-stamps-wrap">
-        <div class="hero-stamps-bar">
-          <div class="stamp-item-card">
-            <strong>👥 精緻專屬小班制</strong>
-            <small>全職專任師資穩定帶班</small>
+          <!-- 4 組印章信任標籤 -->
+          <div class="hero-stamps-bar">
+            <div class="stamp-item-card">
+              <strong>👥 精緻專屬小班制</strong>
+              <small>全職專任師資穩定帶班</small>
+            </div>
+            <div class="stamp-item-card">
+              <strong>🛡️ 6 校學區安全接送</strong>
+              <small>右昌莒光導護・4 校專車</small>
+            </div>
+            <div class="stamp-item-card">
+              <strong>📝 自律常規養成</strong>
+              <small>坐姿握筆・作業當日完成</small>
+            </div>
+            <div class="stamp-item-card">
+              <strong>💡 數理與英語素養</strong>
+              <small>珠心算思維・生活情境美語</small>
+            </div>
           </div>
-          <div class="stamp-item-card">
-            <strong>🛡️ 6 校學區安全接送</strong>
-            <small>右昌莒光導護・4 校專車</small>
+        </div>
+
+        <!-- 右欄：拍立得照片拼貼 (嚴選不露臉、極致專注真實照片) -->
+        <div class="hero-collage-wrap">
+          <div class="polaroid-card hero-polaroid-main">
+            <div class="washi-tape washi-tape-orange" style="top:-10px; right:30px; transform:rotate(5deg);"></div>
+            <span class="paper-clip">📎</span>
+            <img src="./photos/curated_mook/hero_focus_writing_noface.jpg" alt="孩子低頭專注握筆書寫作業・守護隱私特寫" loading="eager" decoding="async"/>
+            <div class="polaroid-caption">課堂專注時光・手握筆桿一字一句工整扎根</div>
           </div>
-          <div class="stamp-item-card">
-            <strong>📝 自律常規養成</strong>
-            <small>坐姿握筆・作業當日完成</small>
+
+          <div class="polaroid-card hero-polaroid-sub">
+            <div class="washi-tape washi-tape-green" style="top:-10px; left:20px; transform:rotate(-6deg);"></div>
+            <img src="./photos/curated_mook/hero_focus_mindmap_noface.jpg" alt="放射狀心智圖與觀念邏輯自主推導" loading="eager" decoding="async"/>
+            <div class="polaroid-caption">邏輯本質思考・自主心智圖推導練習</div>
           </div>
-          <div class="stamp-item-card">
-            <strong>💡 數理與英語素養</strong>
-            <small>珠心算思維・生活情境美語</small>
+
+          <div class="vintage-stamp" style="position: absolute; bottom: -10px; left: 10px;">
+            <span>SANGSUEH</span>
+            <strong>精緻小班</strong>
+            <span>2027寒假</span>
           </div>
         </div>
       </div>
     </section>
 
     <!-- =========================================================
-         家長痛點與教學理念專區（往下滑呈現：常規養成 × 邏輯思考）
+         家長痛點專區：活頁手帳便箋紙 (去除同業名稱、修正排版折字)
          ========================================================= -->
     <section class="pain-section-mook" id="concept">
-      <div class="concept-philosophy-banner">
-        <div>
-          <div class="mook-badge">OUR PHILOSOPHY</div>
-          <h2 class="mook-section-title" style="text-align:left; margin:12px 0 14px;">
-            專注常規勝過考卷刷題・<br>
-            <span style="color:var(--orange);">從邏輯本質學會思考</span>
-          </h2>
-          <p style="font-size:15.5px; line-height:1.85; color:var(--ink-soft); margin:0;">
-            由全職專任師資親自帶班，堅持放學作業當日完成、坐姿握筆逐字批改與生活常規訓練，結合珠心算邏輯與生活美語，讓孩子每天扎實進步、家長下班真正安心。
-          </p>
-        </div>
-        <div class="hero-collage-wrap">
-          <div class="polaroid-card hero-polaroid-main">
-            <div class="washi-tape washi-tape-orange" style="top:-10px; right:30px; transform:rotate(5deg);"></div>
-            <span class="paper-clip">📎</span>
-            <img src="./photos/curated_mook/hero_focus_writing_noface.jpg" alt="孩子低頭專注握筆書寫作業・守護隱私特寫" loading="lazy" decoding="async"/>
-            <div class="polaroid-caption">課堂專注時光・手握筆桿一字一句工整扎根</div>
-          </div>
-
-          <div class="polaroid-card hero-polaroid-sub">
-            <div class="washi-tape washi-tape-green" style="top:-10px; left:20px; transform:rotate(-6deg);"></div>
-            <img src="./photos/curated_mook/hero_focus_mindmap_noface.jpg" alt="放射狀心智圖與觀念邏輯自主推導" loading="lazy" decoding="async"/>
-            <div class="polaroid-caption">邏輯本質思考・自主心智圖推導練習</div>
-          </div>
-        </div>
-      </div>
-
       <div class="mook-section-header">
         <div class="mook-badge">SPECIAL ISSUE 01</div>
         <h2 class="mook-section-title">學期過半，您是否也正為孩子的學習作息與常規感到焦慮？</h2>
@@ -3472,31 +3362,6 @@
             </div>
           </div>
         </div>
-      </div>
-    </section>
-
-    <!-- =========================================================
-         🏫 1F–3F 班舍空間與安全動線開箱（2026-1211 最新定稿圖卡）
-         ========================================================= -->
-    <section class="summer-mook-section" id="campus-tour-home" style="background: #FAF6EE; border-top: 2px dashed var(--border-dashed); border-bottom: 2px dashed var(--border-dashed);">
-      <div class="mook-section-header">
-        <div class="mook-badge">CAMPUS TOUR · 1F–3F</div>
-        <h2 class="mook-section-title">🏫 放學後走進尚學：1F 到 3F 學習與安全空間開箱</h2>
-        <p class="mook-section-subtitle">
-          從一樓櫃檯報到、二樓安親教室定心寫作業，到三樓互動教室與消防安全動線，左右滑動一次看懂孩子放學後的真實學習環境。
-        </p>
-      </div>
-      <div class="campus-tour-strip">
-        <div class="campus-tour-card"><img src="./photos/campus_tour_202612/tour_01.jpg" alt="1F 一樓門口與櫃檯" loading="lazy" decoding="async"></div>
-        <div class="campus-tour-card"><img src="./photos/campus_tour_202612/tour_02.jpg" alt="2F 二樓課後安親大教室" loading="lazy" decoding="async"></div>
-        <div class="campus-tour-card"><img src="./photos/campus_tour_202612/tour_03.jpg" alt="2F 二樓課後安親教室" loading="lazy" decoding="async"></div>
-        <div class="campus-tour-card"><img src="./photos/campus_tour_202612/tour_04.jpg" alt="往三樓教室動線" loading="lazy" decoding="async"></div>
-        <div class="campus-tour-card"><img src="./photos/campus_tour_202612/tour_05.jpg" alt="3F 三樓互動教學教室" loading="lazy" decoding="async"></div>
-        <div class="campus-tour-card"><img src="./photos/campus_tour_202612/tour_06.jpg" alt="消防安全把關" loading="lazy" decoding="async"></div>
-        <div class="campus-tour-card"><img src="./photos/campus_tour_202612/tour_07.jpg" alt="教室安全細節" loading="lazy" decoding="async"></div>
-      </div>
-      <div style="text-align:center; margin-top: 14px;">
-        <a href="about.html#campus-tour" class="btn-mook-secondary" style="display:inline-flex; padding:10px 20px; font-size:14px;">查看完整班舍介紹與立案資訊 →</a>
       </div>
     </section>
 
