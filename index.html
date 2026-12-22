@@ -2589,6 +2589,18 @@
     function gtag(){dataLayer.push(arguments);}
     gtag('js', new Date());
     gtag('config', 'G-MFRS7NF134');
+
+    // 2026-12 傳單 QR Code 專屬自動導流（保留 UTM 追蹤，一般首頁訪客不受影響）
+    (function () {
+      try {
+        var params = new URLSearchParams(window.location.search);
+        var src = params.get('utm_source');
+        var camp = params.get('utm_campaign');
+        if (src === 'flyer' && (camp === '202612_dm' || camp === '202612_music')) {
+          window.location.replace('./winter-2027.html' + window.location.search);
+        }
+      } catch (e) {}
+    })();
   </script>
 
   <!-- Meta Pixel Code -->
