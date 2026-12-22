@@ -2194,6 +2194,391 @@
         grid-template-columns: 1fr !important;
       }
     }
+
+    /* =========================================================
+       2027 寒假雙營隊精華展示區（首頁黃金第二屏）
+       ========================================================= */
+    .winter-home-section {
+      padding: clamp(36px, 5vw, 56px) clamp(16px, 5vw, 60px);
+      background:
+        radial-gradient(circle at 90% 10%, rgba(232, 201, 104, 0.18), transparent 36%),
+        linear-gradient(180deg, #FBF6EA 0%, #F7F2E8 100%);
+      border-top: 1.5px solid var(--border-ink);
+      border-bottom: 1.5px solid var(--border-ink);
+    }
+    .winter-home-inner {
+      max-width: 1160px;
+      margin: 0 auto;
+    }
+    .winter-home-head {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 14px;
+      margin-bottom: 24px;
+    }
+    .winter-home-head h2 {
+      font-family: 'Noto Serif TC', serif;
+      font-size: clamp(23px, 3vw, 33px);
+      font-weight: 900;
+      margin: 8px 0 6px;
+      color: var(--ink);
+      line-height: 1.25;
+    }
+    .winter-home-head p {
+      margin: 0;
+      font-size: 14.5px;
+      color: var(--ink-soft);
+      font-weight: 600;
+    }
+    .winter-home-all-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: var(--ink);
+      color: var(--yellow) !important;
+      text-decoration: none;
+      padding: 10px 18px;
+      border-radius: 999px;
+      font-size: 13.5px;
+      font-weight: 850;
+      white-space: nowrap;
+      transition: transform 0.18s ease;
+    }
+    .winter-home-all-link:hover {
+      transform: translateY(-2px);
+    }
+    .winter-dual-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 22px;
+      align-items: stretch;
+    }
+    /* 左卡：校內 10 日冬令營（日系 MOOK 暖米風格） */
+    .wh-card-indoor {
+      background: var(--paper-warm);
+      border: 2px solid var(--ink);
+      border-radius: 18px;
+      padding: 24px;
+      box-shadow: 5px 5px 0 var(--yellow);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 16px;
+    }
+    .wh-top-tags {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      margin-bottom: 10px;
+    }
+    .wh-tag-green {
+      background: var(--green-light);
+      color: var(--green);
+      border: 1px solid var(--green);
+      font-size: 12px;
+      font-weight: 850;
+      padding: 3px 11px;
+      border-radius: 999px;
+    }
+    .wh-tag-early {
+      background: var(--orange-light);
+      color: var(--orange);
+      border: 1px dashed var(--orange);
+      font-size: 12px;
+      font-weight: 850;
+      padding: 3px 11px;
+      border-radius: 999px;
+    }
+    .wh-card-indoor h3 {
+      font-family: 'Noto Serif TC', serif;
+      font-size: clamp(20px, 2.2vw, 25px);
+      font-weight: 900;
+      margin: 0 0 8px;
+      color: var(--ink);
+      line-height: 1.28;
+    }
+    .wh-card-indoor .wh-lead {
+      font-size: 13.8px;
+      color: var(--ink-soft);
+      margin: 0 0 14px;
+      line-height: 1.6;
+    }
+    .wh-week-list {
+      display: grid;
+      gap: 8px;
+      margin-bottom: 14px;
+    }
+    .wh-week-row {
+      display: grid;
+      grid-template-columns: 94px 1fr;
+      gap: 10px;
+      align-items: center;
+      background: var(--paper);
+      border: 1px solid var(--border-ink);
+      border-radius: 10px;
+      padding: 9px 12px;
+      font-size: 13px;
+    }
+    .wh-week-row strong {
+      color: var(--green);
+      font-weight: 900;
+      font-size: 12.5px;
+    }
+    .wh-week-row span {
+      color: var(--ink);
+      font-weight: 700;
+    }
+    .wh-indoor-meta {
+      font-size: 12.5px;
+      font-weight: 750;
+      color: #24533F;
+      background: var(--green-light);
+      border-radius: 8px;
+      padding: 9px 12px;
+    }
+    .wh-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+    .wh-btn-indoor {
+      flex: 1 1 auto;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      background: var(--orange);
+      color: #FFF !important;
+      border: 1.5px solid var(--ink);
+      box-shadow: 3px 3px 0 var(--yellow);
+      padding: 10px 16px;
+      border-radius: 10px;
+      font-size: 13.5px;
+      font-weight: 900;
+      text-decoration: none;
+    }
+    .wh-btn-tel-light {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 5px;
+      background: #FFF;
+      color: var(--ink) !important;
+      border: 1.5px solid var(--ink);
+      padding: 10px 14px;
+      border-radius: 10px;
+      font-size: 13.5px;
+      font-weight: 850;
+      text-decoration: none;
+      white-space: nowrap;
+    }
+
+    /* 右卡：兩輪好型單車挑戰營（重磅深岩暗黑特輯，對齊 P117 設計） */
+    .wh-card-biking {
+      position: relative;
+      background-color: #181E1C;
+      background-image:
+        radial-gradient(circle at 86% 14%, rgba(234, 94, 40, 0.28), transparent 42%),
+        radial-gradient(circle at 12% 90%, rgba(246, 201, 69, 0.16), transparent 40%),
+        repeating-linear-gradient(-45deg, rgba(255,255,255,0.025) 0, rgba(255,255,255,0.025) 2px, transparent 2px, transparent 10px);
+      color: #F8F5EE;
+      border: 2px solid #EA5E28;
+      border-radius: 18px;
+      padding: 24px;
+      box-shadow: 5px 5px 0 #EA5E28;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 14px;
+      overflow: hidden;
+    }
+    .wh-biking-stamp {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      border: 1.5px solid #EA5E28;
+      background: rgba(234, 94, 40, 0.16);
+      color: #FFF;
+      font-size: 12px;
+      font-weight: 900;
+      padding: 3px 11px;
+      border-radius: 5px;
+      transform: rotate(-1.5deg);
+    }
+    .wh-biking-stamp .fire { color: #EA5E28; }
+    .wh-biking-early {
+      background: #F6C945;
+      color: #181E1C;
+      font-size: 11.5px;
+      font-weight: 900;
+      padding: 3px 10px;
+      border-radius: 999px;
+    }
+    .wh-biking-header-row {
+      display: grid;
+      grid-template-columns: 1fr 148px;
+      gap: 14px;
+      align-items: center;
+    }
+    .wh-card-biking h3 {
+      font-family: 'Noto Serif TC', serif;
+      font-size: clamp(20px, 2.2vw, 25px);
+      font-weight: 900;
+      margin: 0 0 6px;
+      color: #FFF;
+      line-height: 1.26;
+    }
+    .wh-card-biking h3 .fire { color: #EA5E28; }
+    .wh-card-biking h3 .gold { color: #F6C945; }
+    .wh-biking-date {
+      display: inline-block;
+      font-size: 13px;
+      font-weight: 850;
+      color: #FFF;
+      border-left: 3px solid #EA5E28;
+      background: rgba(0, 0, 0, 0.42);
+      padding: 5px 10px;
+      border-radius: 0 6px 6px 0;
+      margin-bottom: 8px;
+    }
+    .wh-biking-polaroid {
+      position: relative;
+      background: #FFFDF8;
+      padding: 6px 6px 18px;
+      border-radius: 3px;
+      transform: rotate(2.5deg);
+      box-shadow: 0 10px 22px rgba(0,0,0,0.45);
+    }
+    .wh-biking-polaroid::before {
+      content: '';
+      position: absolute;
+      top: -7px;
+      right: 12px;
+      width: 42px;
+      height: 13px;
+      background: #EA5E28;
+      transform: rotate(14deg);
+      opacity: 0.92;
+    }
+    .wh-biking-polaroid img {
+      width: 100%;
+      aspect-ratio: 4 / 3;
+      object-fit: cover;
+      display: block;
+    }
+    .wh-biking-polaroid span {
+      display: block;
+      text-align: center;
+      font-size: 10.5px;
+      font-weight: 900;
+      color: #24312E;
+      margin-top: 4px;
+    }
+    .wh-route-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin: 6px 0 10px;
+    }
+    .wh-route-pills span {
+      font-size: 12px;
+      font-weight: 800;
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px solid rgba(246, 201, 69, 0.3);
+      color: #F8F5EE;
+      padding: 4px 9px;
+      border-radius: 8px;
+    }
+    .wh-route-pills span.peak {
+      border-color: #EA5E28;
+      color: #F6C945;
+      background: rgba(234, 94, 40, 0.2);
+    }
+    .wh-biking-safety {
+      font-size: 12.8px;
+      color: rgba(248, 245, 238, 0.88);
+      background: rgba(255, 255, 255, 0.06);
+      border-radius: 8px;
+      padding: 9px 12px;
+      line-height: 1.55;
+    }
+    .wh-biking-safety strong { color: #F6C945; }
+    .wh-btn-biking-fire {
+      flex: 1 1 auto;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      background: #EA5E28;
+      color: #FFF !important;
+      border: 1.5px solid #F6C945;
+      padding: 10px 16px;
+      border-radius: 10px;
+      font-size: 13.5px;
+      font-weight: 900;
+      text-decoration: none;
+    }
+    .wh-btn-biking-tel {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 5px;
+      background: #F6C945;
+      color: #181E1C !important;
+      border: 1.5px solid #181E1C;
+      padding: 10px 14px;
+      border-radius: 10px;
+      font-size: 13.5px;
+      font-weight: 900;
+      text-decoration: none;
+      white-space: nowrap;
+    }
+    .wh-host-micro {
+      font-size: 11.5px;
+      color: rgba(248, 245, 238, 0.72);
+      margin-top: -6px;
+    }
+    .wh-combo-strip {
+      margin-top: 18px;
+      background: var(--paper-warm);
+      border: 1.5px dashed var(--ink);
+      border-radius: 12px;
+      padding: 12px 18px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      font-size: 13.5px;
+      font-weight: 750;
+      color: var(--ink);
+    }
+    .wh-combo-strip a {
+      color: var(--orange);
+      font-weight: 900;
+      text-decoration: underline;
+    }
+    @media (max-width: 900px) {
+      .winter-dual-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+    @media (max-width: 560px) {
+      .wh-biking-header-row {
+        grid-template-columns: 1fr;
+      }
+      .wh-biking-polaroid {
+        max-width: 240px;
+        transform: rotate(0deg);
+      }
+      .wh-week-row {
+        grid-template-columns: 82px 1fr;
+      }
+    }
   
   </style>
 
@@ -2300,6 +2685,106 @@
             <strong>精緻小班</strong>
             <span>2027寒假</span>
           </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         2027 寒假雙營隊精華展示區（首頁黃金第二屏）
+         ========================================================= -->
+    <section class="winter-home-section" id="winter-2027">
+      <div class="winter-home-inner">
+        <div class="winter-home-head">
+          <div>
+            <div class="mook-badge">❄️ WINTER 2027 ・ 當期雙營隊課表公開</div>
+            <h2>2027 寒假雙營隊：校內 10 日先修 × 兩輪好型單車挑戰</h2>
+            <p>把握 1/21（四）～ 2/3（三）精華 10 日，充實先修不留白、2/11 無縫開學｜開放校外新生報名・支援全期或彈性勾選日期搭配</p>
+          </div>
+          <a class="winter-home-all-link" href="./winter-2027.html">查看完整互動課表與早鳥 →</a>
+        </div>
+
+        <div class="winter-dual-grid">
+          <!-- 左卡：2027 尚學冬令營（校內 10 日） -->
+          <article class="wh-card-indoor">
+            <div>
+              <div class="wh-top-tags">
+                <span class="wh-tag-green">🎒 CAMP 01 ・ 校內 10 日（1/21–2/3）</span>
+                <span class="wh-tag-early">🔥 12/30 前早鳥優惠</span>
+              </div>
+              <h3>2027 尚學冬令營｜先修奠基 × 環遊世界</h3>
+              <p class="wh-lead">
+                告別寒假作息大亂與整天看 3C！以「課業先修、多元文化、生活實作」三條主線，讓孩子 10 天完成寒假作業、先修下學期數學與閱讀成語，2/11 無縫開學。
+              </p>
+              <div class="wh-week-list">
+                <div class="wh-week-row">
+                  <strong>W1（1/21–22）</strong>
+                  <span>寒假作業督導 × 戶外活動舒展</span>
+                </div>
+                <div class="wh-week-row">
+                  <strong>W2（1/25–29）</strong>
+                  <span>環遊世界大富翁 × 先修數學 / 閱讀成語 / 戶外活動</span>
+                </div>
+                <div class="wh-week-row">
+                  <strong>W3（2/1–2/3）</strong>
+                  <span>各國年節文化 × 跳蚤市場實戰 × 結業戶外活動</span>
+                </div>
+              </div>
+              <div class="wh-indoor-meta">
+                ⏰ 07:30–16:00｜全日班（含餐與學科教材）／先修半天班｜1/5 報名截止
+              </div>
+            </div>
+            <div class="wh-actions">
+              <a class="wh-btn-indoor" href="./winter-2027.html#indoor-camp">查看完整 10 日互動課表 →</a>
+              <a class="wh-btn-tel-light" href="tel:073646570">📞 07-364-6570</a>
+            </div>
+          </article>
+
+          <!-- 右卡：2027 冬・兩輪好型（重磅深岩暗黑特輯） -->
+          <article class="wh-card-biking">
+            <div>
+              <div class="wh-top-tags">
+                <span class="wh-biking-stamp"><span class="fire">2027 冬</span>・兩輪好型｜重磅登場</span>
+                <span class="wh-biking-early">🔥 12/31 前早鳥・兩人加碼</span>
+              </div>
+
+              <div class="wh-biking-header-row">
+                <div>
+                  <h3>來了！全高雄<span class="fire">最狂</span>的<br/><span class="gold">國小環島自行車隊</span></h3>
+                  <div class="wh-biking-date">🚴‍♂️ 1/25（一）– 1/29（五）｜台東➔枋寮 5 日 260KM</div>
+                  <div style="font-size:12.8px; color:rgba(248,245,238,0.88); line-height:1.55;">
+                    小學一年級～國中三年級皆可參加，當雙腳真的把台東踩到國境之南，靠自己撐過來的毅力就是最好的成長禮物！
+                  </div>
+                </div>
+                <div class="wh-biking-polaroid">
+                  <img src="./photos/winter_2027/biking_peloton_back.jpg" alt="兩輪好型單車車隊列隊實拍" loading="lazy"/>
+                  <span>5 DAYS・260KM</span>
+                </div>
+              </div>
+
+              <div class="wh-route-pills">
+                <span>D1 台東➔太麻里 30K</span>
+                <span class="peak">▲ D2 壽卡 460m➔旭海 70K</span>
+                <span>D3 鵝鑾鼻➔墾丁 70K</span>
+                <span>D4 枋寮 70K</span>
+                <span>D5 賦歸 20K</span>
+              </div>
+
+              <div class="wh-biking-safety">
+                🛡️ <strong>8 年帶隊安全網</strong>：3 位師長全程領騎押隊・專屬戒護車 3 分鐘內隨行不硬撐・免家長陪騎、每晚定時電話報平安！
+              </div>
+            </div>
+
+            <div class="wh-actions">
+              <a class="wh-btn-biking-fire" href="./winter-2027.html#biking-camp">看 5 日 260KM 路線與實拍 →</a>
+              <a class="wh-btn-biking-tel" href="tel:073632049">📞 07-363-2049</a>
+            </div>
+            <div class="wh-host-micro">主辦單位：尚學文教 × 高雄市楠梓藝文協會｜歡迎私訊粉專獲得詳細優惠資訊！</div>
+          </article>
+        </div>
+
+        <div class="wh-combo-strip">
+          <span>✨ <strong>正在觀望下學期安親班嗎？</strong>先趁寒假 10 天讓孩子實際體驗尚學的帶班節奏與師資，作息也習慣了，2/11 開學無縫銜接最安心！</span>
+          <a href="./winter-2027.html#winter-inquiry">卡位寒假早鳥名額 →</a>
         </div>
       </div>
     </section>
@@ -3712,9 +4197,9 @@
     window.sangSuehNavbarOptions = {
       topNotice: {
         show: true,
-        text: '🎒 尚學文教・2027寒假×115下學期招生中｜右昌/莒光/加昌學區接送',
-        linkText: '30 秒線上問名額 →',
-        linkHref: '#reserve'
+        text: '❄️ 2027 寒假雙營隊課表公開｜校內冬令營 12/30 前早鳥・兩輪好型 12/31 前早鳥',
+        linkText: '查看完整寒假課表 →',
+        linkHref: './winter-2027.html'
       },
       includeHome: true,
       includeAbout: true,
@@ -3725,7 +4210,7 @@
         { text: '家長口碑', href: '#testimonials' },
         { text: '常見問題', href: '#faq' }
       ],
-      summerBtn: { show: true, text: '🍉 2026 成果誌', href: './summer-2026.html' },
+      summerBtn: { show: true, text: '❄️ 2027 寒假營隊', href: './winter-2027.html' },
       bookingBtn: {
         show: true,
         text: '📝 預約到班健檢',

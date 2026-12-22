@@ -696,7 +696,14 @@
             <span>📚 查看完整 7 大課程總覽與詳細課表</span>
             <span class="arrow">→</span>
           </a>
-          <span class="dropdown-footer-tag">專任專職師資・堅持精緻小班</span>
+          <div style="display:flex; align-items:center; gap:14px;">
+            <a href="./winter-2027.html" class="dropdown-footer-link" style="color:#C96D45 !important;">
+              <span>❄️ 2027 寒假營隊</span>
+            </a>
+            <a href="./summer-2026.html" class="dropdown-footer-link">
+              <span>🍉 2026 成果誌</span>
+            </a>
+          </div>
         </div>
       </div>
     </div>`;
@@ -711,17 +718,19 @@
     // 頂部通知條
     const topNotice = opts.topNotice || {
       show: true,
-      text: '💡 專注常規勝過考卷刷題・精緻小班專職專任導師・諮詢專線 (07) 364-6570',
-      linkText: '預約到班健檢 →',
-      linkHref: 'https://docs.google.com/forms/d/e/1FAIpQLSc1BAJFgODdtTjtbdpeRYENubrBgTyIlZJ-Ar8qF0plnQbIKA/viewform'
+      text: '❄️ 2027 寒假雙營隊課表公開｜校內冬令營 12/30 前早鳥・兩輪好型 12/31 前早鳥',
+      linkText: '查看完整寒假課表 →',
+      linkHref: './winter-2027.html'
     };
 
     let topNoticeHtml = '';
     if (topNotice.show !== false) {
+      const topIsExternal = topNotice.linkHref && /^https?:\/\//i.test(topNotice.linkHref);
+      const topTargetAttr = topIsExternal ? ' target="_blank" rel="noopener noreferrer"' : '';
       topNoticeHtml = `
       <div class="top-mook-bar">
         <span>${topNotice.text}</span>
-        ${topNotice.linkHref ? `<a href="${topNotice.linkHref}" target="_blank" rel="noopener noreferrer">${topNotice.linkText}</a>` : ''}
+        ${topNotice.linkHref ? `<a href="${topNotice.linkHref}"${topTargetAttr}>${topNotice.linkText}</a>` : ''}
       </div>`;
     }
 
@@ -765,11 +774,11 @@
       });
     }
 
-    // 右側特殊按鈕
+    // 右側特殊按鈕（當期主推 2027 寒假營隊；2026 暑期成果誌保留於課程下拉、首頁櫥窗與手機抽屜）
     const summerBtn = opts.summerBtn || {
       show: true,
-      text: '🍉 2026 成果誌',
-      href: './summer-2026.html'
+      text: '❄️ 2027 寒假營隊',
+      href: './winter-2027.html'
     };
     if (summerBtn.show !== false) {
       navItemsHtml += `<a class="btn-mook-summer" href="${summerBtn.href}">${summerBtn.text}</a>\n`;
@@ -781,7 +790,9 @@
       href: 'https://docs.google.com/forms/d/e/1FAIpQLSc1BAJFgODdtTjtbdpeRYENubrBgTyIlZJ-Ar8qF0plnQbIKA/viewform'
     };
     if (bookingBtn.show !== false) {
-      navItemsHtml += `<a class="btn-mook-booking" href="${bookingBtn.href}" target="_blank" rel="noopener noreferrer">${bookingBtn.text}</a>\n`;
+      const bookingIsExternal = bookingBtn.href && /^https?:\/\//i.test(bookingBtn.href);
+      const bookingTargetAttr = bookingIsExternal ? ' target="_blank" rel="noopener noreferrer"' : '';
+      navItemsHtml += `<a class="btn-mook-booking" href="${bookingBtn.href}"${bookingTargetAttr}>${bookingBtn.text}</a>\n`;
     }
 
     // 手機端快捷按鈕
@@ -865,6 +876,13 @@
               <div class="drawer-link-icon"><span class="d-emoji">📚</span></div>
               <div class="drawer-link-body">
                 <div class="d-name">7 大核心學程總覽</div>
+              </div>
+            </a>
+            <a class="drawer-link" href="./winter-2027.html" style="background:#FFF8E7; border-color:#C96D45;">
+              <div class="drawer-link-icon"><span class="d-emoji">❄️</span></div>
+              <div class="drawer-link-body">
+                <div class="d-name" style="color:#C96D45;">2027 寒假雙營隊課表</div>
+                <div class="d-sub">校內 10 日冬令營 × 兩輪好型單車營（早鳥中）</div>
               </div>
             </a>
             <a class="drawer-link" href="./summer-2026.html">
