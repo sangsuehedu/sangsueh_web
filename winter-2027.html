@@ -303,6 +303,59 @@
       font-weight: 600;
     }
 
+    
+    .hero-visual-card {
+      background: var(--paper-warm);
+      border: 2px solid var(--ink);
+      border-radius: 16px;
+      overflow: hidden;
+      box-shadow: 5px 5px 0 rgba(36, 49, 46, 0.14);
+      margin-bottom: 14px;
+    }
+    .hero-visual-photo {
+      position: relative;
+      height: 190px;
+      overflow: hidden;
+      border-bottom: 1.5px solid var(--ink);
+    }
+    .hero-visual-photo img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center 22%;
+      display: block;
+    }
+    .hero-visual-badge {
+      position: absolute;
+      left: 12px;
+      bottom: 10px;
+      background: rgba(24, 30, 28, 0.88);
+      color: var(--yellow-bright);
+      font-size: 12px;
+      font-weight: 850;
+      padding: 4px 12px;
+      border-radius: 999px;
+      border: 1px solid rgba(246, 201, 69, 0.45);
+    }
+    @media (max-width: 900px) {
+      .winter-hero { padding: 20px 16px 24px; }
+      .winter-hero-title { font-size: 24px; margin-bottom: 8px; }
+      .winter-hero-desc { font-size: 14px; margin-bottom: 14px; }
+      .hero-visual-photo { height: 165px; }
+      .hero-camp-jumpers { grid-template-columns: 1fr; gap: 10px; margin-bottom: 14px; }
+    }
+
+    
+    .winter-hero-grid > * { min-width: 0; max-width: 100%; }
+    .early-ribbon { max-width: 100%; white-space: normal; line-height: 1.4; text-align: left; }
+    @media (max-width: 900px) {
+      .winter-hero-grid { grid-template-columns: 1fr !important; gap: 14px; }
+      .hero-top-meta { margin-bottom: 10px; gap: 6px; }
+      .early-ribbon { font-size: 11.5px; padding: 4px 10px; }
+      .camp-jumper { padding: 11px 14px; }
+      .jumper-sub { font-size: 12px; white-space: normal; }
+    }
+
     /* 2027 寒假剛性日曆條 */
     .calendar-strip {
       background: var(--paper-warm);
@@ -1762,76 +1815,247 @@
     <!-- =========================================================
          HERO：2027 寒假雙營隊特刊刊頭
          ========================================================= -->
-    <section class="winter-hero" id="top">
+    <section class="winter-hero" id="top" data-ga-section="hero_top">
       <div class="winter-container">
         <div class="hero-top-meta">
           <span class="issue-pill">
             <span>WINTER SPECIAL ISSUE</span>
             <span class="gold">2027 寒假雙營隊</span>
           </span>
-          <span class="early-ribbon" id="hero-early-countdown">🔥 校內早鳥至 12/30 ・ 兩輪好型早鳥至 12/31</span>
+          <span class="early-ribbon" id="hero-early-countdown">🔥 兩輪好型早鳥至 12/31 ・ 校內早鳥至 12/30</span>
         </div>
 
         <div class="winter-hero-grid">
           <div>
             <h1 class="winter-hero-title">
-              10 天高密度寒假企劃・<br/>
-              <span class="accent">先修扎根 × 熱血挑戰</span>雙線登場
+              10 天短寒假，給孩子<br/>
+              <span class="accent">260KM 勇氣 × 課業能力</span>
             </h1>
             <p class="winter-hero-desc">
-              把握 2027 寒假 <strong>1/21（四）～ 2/3（三）共 10 個精華上課日</strong>，過年前就把作業與先修穩穩扎根、2/11 精神飽滿無縫開學！
-              尚學同步推出「<strong>校內 10 日冬令營</strong>」與重磅「<strong>兩輪好型 5 日 260KM 單車營</strong>」——開放校外新生報名，並支援<strong>全期或彈性勾選日期自由搭配</strong>！
+              <strong>1/25–1/29 兩輪好型單車營（台東－枋寮）</strong>＋<strong>1/21–2/3 校內 10 日作業先修冬令營</strong>，開放校外新生與彈性日期搭配！
             </p>
 
             <div class="hero-camp-jumpers">
-              <a class="camp-jumper indoor" href="#indoor-camp">
-                <span class="jumper-tag">CAMP 01 ・ 校內 10 日</span>
+              <a class="camp-jumper biking" href="#biking-camp" data-ga-cta="hero_jump_biking">
+                <span class="jumper-tag">CAMP 01 ・ 熱門主打</span>
+                <span class="jumper-title">🚴‍♂️ 2027 冬・兩輪好型</span>
+                <span class="jumper-sub">1/25–1/29｜台東－枋寮 5日260KM・戒護車隨行 ↓</span>
+              </a>
+              <a class="camp-jumper indoor" href="#indoor-camp" data-ga-cta="hero_jump_indoor">
+                <span class="jumper-tag">CAMP 02 ・ 校內 10 日</span>
                 <span class="jumper-title">🎒 2027 尚學冬令營</span>
                 <span class="jumper-sub">1/21–2/3｜作業先修・環遊世界・跳蚤市場 ↓</span>
-              </a>
-              <a class="camp-jumper biking" href="#biking-camp">
-                <span class="jumper-tag">CAMP 02 ・ 重磅登場！</span>
-                <span class="jumper-title">🚴‍♂️ 2027 冬・兩輪好型</span>
-                <span class="jumper-sub">1/25–1/29｜台東➔壽卡➔枋寮 5日260KM ↓</span>
               </a>
             </div>
           </div>
 
-          <!-- 右側：2027 寒假剛性日曆一覽 -->
-          <aside class="calendar-strip" aria-label="2027 寒假關鍵日程">
-            <div class="calendar-strip-head">
-              <strong>📅 2027 寒假關鍵時程總覽</strong>
-              <span>2/11 開學無縫銜接</span>
-            </div>
-            <div class="timeline-nodes">
-              <div class="t-node">
-                <span class="t-date">1/20（三）</span>
-                <span class="t-desc">國小休業式<small>正式展開寒假節奏</small></span>
+          <!-- 右側（手機首屏緊接呈現）：實拍主視覺＋簡潔關鍵日程 -->
+          <aside aria-label="2027 寒假實拍與關鍵日程">
+            <div class="hero-visual-card">
+              <div class="hero-visual-photo">
+                <img src="./photos/winter_2027/biking_victory_cover.jpg" alt="2027 冬・兩輪好型單車挑戰營枋寮完騎合影"/>
+                <span class="hero-visual-badge">🚴‍♂️ 台東 → 枋寮 5 天 260KM・專屬戒護車隨行</span>
               </div>
-              <div class="t-node highlight-indoor">
-                <span class="t-date">1/21 – 2/3</span>
-                <span class="t-desc">🎒 尚學冬令營（共 10 個上課日）<small>07:30–16:00｜全日班 / 先修半天班｜可彈性勾選</small></span>
-              </div>
-              <div class="t-node highlight-biking">
-                <span class="t-date">1/25 – 1/29</span>
-                <span class="t-desc">🚴‍♂️ 兩輪好型單車營（5 天 260KM）<small>小一～國三皆可參加｜可與校內冬令營前後銜接</small></span>
-              </div>
-              <div class="t-node">
-                <span class="t-date">2/4 – 2/10</span>
-                <span class="t-desc">🧧 農曆春節連假（2/5 除夕）<small>2/11（四）開學・寒假作業早已完成！</small></span>
+              <div class="calendar-strip" style="border:none; box-shadow:none; border-radius:0; padding:14px 16px;">
+                <div class="calendar-strip-head" style="margin-bottom:8px; padding-bottom:8px;">
+                  <strong>📅 2027 寒假關鍵時程</strong>
+                  <span>2/11 開學無縫銜接</span>
+                </div>
+                <div class="timeline-nodes" style="gap:7px;">
+                  <div class="t-node highlight-biking" style="padding:7px 10px;">
+                    <span class="t-date">1/25 – 1/29</span>
+                    <span class="t-desc">🚴‍♂️ 兩輪好型單車營（5 天 260KM）<small>小一～國三皆可｜可與校內冬令營銜接</small></span>
+                  </div>
+                  <div class="t-node highlight-indoor" style="padding:7px 10px;">
+                    <span class="t-date">1/21 – 2/3</span>
+                    <span class="t-desc">🎒 校內冬令營（10 個上課日）<small>07:30–16:00｜全日班 / 先修半天班</small></span>
+                  </div>
+                </div>
               </div>
             </div>
           </aside>
         </div>
+      </div>
+    </section>
 
-        <!-- 高調轉換鉤子：寒假 10 天 = 下學期安親最無痛的體驗入口 -->
-        <div class="winter-trial-callout">
-          <div class="wtc-copy">
-            <span class="wtc-badge">✨ 校外家長・轉班新生推薦</span>
-            <h2>正在觀望下學期安親班嗎？</h2>
-            <p>學期中換環境總是猶豫，不如趁寒假 10 天先讓孩子實際體驗尚學的帶班節奏與師資。孩子適應了、作息也習慣了，2/11 開學無縫銜接最安心！</p>
+    <!-- =========================================================
+         PART 02：重磅登場！2027 冬・兩輪好型（深岩暗黑跨頁特輯）
+         嚴守紅線：絕不提 3C、絕不寫價格、電話 07-363-2049、尚學文教 × 高雄市楠梓藝文協會
+         ========================================================= -->
+    <section class="mook-sec biking-spread" id="biking-camp" data-ga-section="biking_camp">
+      <div class="winter-container">
+        <div class="biking-top-banner">
+          <div class="biking-stamp-box">
+            <span class="orange">2027 冬</span>
+            <span>・兩輪好型｜重磅登場</span>
           </div>
-          <a href="#winter-inquiry">卡位寒假體驗與早鳥 →</a>
+          <span class="biking-host-tag">主辦單位：尚學文教 × 高雄市楠梓藝文協會</span>
+        </div>
+
+        <div class="biking-hero-grid">
+          <div>
+            <h2 class="biking-headline">
+              來了！全高雄<span class="fire">最狂</span>的<br/>
+              <span class="gold">國小環島自行車隊</span>
+            </h2>
+
+            <div class="biking-date-bar">
+              <span>🚴‍♂️ 2027/1/25（一）– 1/29（五）｜台東出發，5 天熱血踩過 260KM！</span>
+            </div>
+
+            <p class="biking-story">
+              每次出發前，爸媽最常問：「孩子才國小，真的騎得完嗎？」<br/>
+              老實說，我們看過很多孩子，剛碰到上坡就想放棄；卻在隊友的加油聲裡，咬著牙一步一步展現出連自己都驚訝的意志力。當雙腳真的把台東踩到國境之南，這股靠自己撐過來的毅力，就是「兩輪好型」最想帶給孩子的禮物。
+            </p>
+
+            <div class="biking-badges">
+              <span class="b-badge age">🎯 小學一年級 ～ 國中三年級皆可參加</span>
+              <span class="b-badge early">🔥 12/31 前早鳥優惠・兩人同行另有加碼</span>
+            </div>
+
+            <div class="biking-cta-btns">
+              <a class="btn-biking-fire" href="tel:073632049">📞 報名專線 07-363-2049</a>
+              <a class="btn-biking-gold js-select-camp" href="#winter-inquiry" data-camp="2027 冬・兩輪好型單車營（1/25–1/29）">⚡ 線上詢問兩輪好型優惠</a>
+            </div>
+          </div>
+
+          <!-- 右欄：MOOK 風格拍立得雙拼貼＋紙膠帶＋印章 -->
+          <div class="biking-collage">
+            <div class="dark-polaroid main-shot">
+              <span class="tape tape-dark" style="top:-9px; left:18px; transform:rotate(-18deg);"></span>
+              <span class="tape tape-orange" style="top:-10px; right:22px; transform:rotate(14deg);"></span>
+              <img src="./photos/winter_2027/biking_peloton_back.jpg" alt="兩輪好型車隊列隊前行實拍"/>
+              <div class="cap">8 年帶隊穩穩領騎</div>
+            </div>
+
+            <div class="dark-polaroid sub-shot">
+              <span class="tape tape-orange" style="top:-8px; left:14px; transform:rotate(-10deg); width:52px; height:16px;"></span>
+              <img src="./photos/winter_2027/biking_victory_cover.jpg" alt="枋寮勝利舉手完騎合影" style="object-position: center 22%;"/>
+              <div class="cap">枋寮完騎・靠自己撐過來的榮耀！</div>
+            </div>
+
+            <div class="shouka-round-stamp" aria-hidden="true">
+              <span>5 DAYS</span>
+              <strong>260KM</strong>
+              <span>壽卡 460m</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- 5 日 260KM 實戰路線（手繪風海拔虛線軌跡＋站點卡片） -->
+        <div class="route-board">
+          <div class="route-board-head">
+            <h3>📍 5 日 <span>260KM</span> 實戰路線：從太平洋一路踩上壽卡！</h3>
+            <span class="route-quote">「逆風與長坡不靠說教，踩過才知道自己有多強。」</span>
+          </div>
+
+          <div class="route-svg-wrap" aria-hidden="true">
+            <svg viewBox="0 0 960 132" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <!-- 山峰剪影（壽卡 460m） -->
+              <path d="M210 92 L292 28 L334 56 L362 42 L430 92 Z" fill="rgba(234,94,40,0.22)" stroke="#EA5E28" stroke-width="2" stroke-linejoin="round"/>
+              <!-- 海浪意象（太平洋/國境之南） -->
+              <path d="M515 84 Q535 66 555 84 T595 84 T635 84" stroke="#64A8B8" stroke-width="2.5" stroke-linecap="round" opacity="0.8"/>
+              <path d="M675 90 Q695 76 715 90 T755 90" stroke="#64A8B8" stroke-width="2" stroke-linecap="round" opacity="0.65"/>
+              <!-- 虛線路線軌跡 -->
+              <path d="M60 94 C140 92, 215 40, 292 36 C375 32, 435 86, 520 86 C605 86, 675 74, 745 78 C815 82, 855 68, 900 58" stroke="#F8F5EE" stroke-width="3" stroke-dasharray="8 7" stroke-linecap="round"/>
+              <!-- 5 個節點 -->
+              <circle cx="60" cy="94" r="7" fill="#EA5E28" stroke="#FFF" stroke-width="2.5"/>
+              <circle cx="292" cy="36" r="8.5" fill="#F6C945" stroke="#181E1C" stroke-width="2.5"/>
+              <circle cx="520" cy="86" r="7" fill="#EA5E28" stroke="#FFF" stroke-width="2.5"/>
+              <circle cx="745" cy="78" r="7" fill="#EA5E28" stroke="#FFF" stroke-width="2.5"/>
+              <circle cx="900" cy="58" r="8" fill="#F6C945" stroke="#FFF" stroke-width="2.5"/>
+              <!-- 標籤文字 -->
+              <text x="292" y="18" text-anchor="middle" fill="#F6C945" font-size="13" font-weight="900" font-family="Noto Sans TC, sans-serif">▲ 壽卡鐵馬驛站 460m</text>
+              <text x="60" y="120" text-anchor="middle" fill="#F8F5EE" font-size="12" font-weight="800" font-family="Noto Sans TC, sans-serif">Day 1 台東</text>
+              <text x="292" y="120" text-anchor="middle" fill="#F6C945" font-size="12" font-weight="800" font-family="Noto Sans TC, sans-serif">Day 2 壽卡➔旭海</text>
+              <text x="520" y="120" text-anchor="middle" fill="#F8F5EE" font-size="12" font-weight="800" font-family="Noto Sans TC, sans-serif">Day 3 鵝鑾鼻國境之南</text>
+              <text x="745" y="120" text-anchor="middle" fill="#F8F5EE" font-size="12" font-weight="800" font-family="Noto Sans TC, sans-serif">Day 4 枋寮</text>
+              <text x="900" y="40" text-anchor="middle" fill="#F6C945" font-size="13" font-weight="900" font-family="Noto Sans TC, sans-serif">🏁 賦歸</text>
+            </svg>
+          </div>
+
+          <div class="route-days-grid">
+            <div class="route-day-card">
+              <div class="rd-top"><span>Day 1 ・ 1/25</span><span class="rd-km">30KM</span></div>
+              <div class="rd-path">台東 ➔ 太麻里</div>
+              <div class="rd-note">暖身適應隊形與海岸節奏</div>
+            </div>
+            <div class="route-day-card peak">
+              <div class="rd-top"><span>Day 2 ・ 1/26</span><span class="rd-km">70KM</span></div>
+              <div class="rd-path">太麻里 ➔ 壽卡（460m）➔ 旭海</div>
+              <div class="rd-note">🔥 翻越海拔 460 公尺壽卡驛站</div>
+            </div>
+            <div class="route-day-card">
+              <div class="rd-top"><span>Day 3 ・ 1/27</span><span class="rd-km">70KM</span></div>
+              <div class="rd-path">旭海 ➔ 鵝鑾鼻 ➔ 墾丁</div>
+              <div class="rd-note">一路踩進國境之南經典地標</div>
+            </div>
+            <div class="route-day-card">
+              <div class="rd-top"><span>Day 4 ・ 1/28</span><span class="rd-km">70KM</span></div>
+              <div class="rd-path">鵝鑾鼻 ➔ 枋寮</div>
+              <div class="rd-note">屏鵝海岸長距離耐力考驗</div>
+            </div>
+            <div class="route-day-card">
+              <div class="rd-top"><span>Day 5 ・ 1/29</span><span class="rd-km">20KM</span></div>
+              <div class="rd-path">枋寮賦歸</div>
+              <div class="rd-note">🏁 滿載毅力與成就感凱旋歸來</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 8 年帶隊經驗安全網 -->
+        <div class="safety-grid">
+          <div class="safety-card">
+            <div class="s-icon">🛡️</div>
+            <h4>3 位師長領騎＋押隊</h4>
+            <p>8 年豐富帶隊經驗，全程「前導領騎＋後衛押隊」，穩穩掌控車隊節奏與路況安全。</p>
+          </div>
+          <div class="safety-card">
+            <div class="s-icon">🚐</div>
+            <h4>專屬戒護車 3 分鐘內隨行</h4>
+            <p>隨隊專屬戒護車緊跟照護，孩子體力不支絕不硬撐，人車直接上車休息補給。</p>
+          </div>
+          <div class="safety-card">
+            <div class="s-icon">📞</div>
+            <h4>免家長陪騎・每晚報平安</h4>
+            <p>不要求家長陪騎，讓孩子在團隊中獨立完成挑戰，每晚定時電話向家中報平安。</p>
+          </div>
+        </div>
+
+        <!-- 實拍三連拍立得見證 -->
+        <div class="biking-gallery">
+          <div class="dark-polaroid">
+            <span class="tape tape-orange" style="top:-8px; right:16px; transform:rotate(12deg); width:58px; height:17px;"></span>
+            <img src="./photos/winter_2027/biking_shouka_day2.jpg" alt="壽卡鐵馬驛站車隊合影" style="object-position: center 30%;"/>
+            <div class="cap">Day 2 壽卡鐵馬驛站達陣！</div>
+          </div>
+          <div class="dark-polaroid">
+            <span class="tape tape-dark" style="top:-8px; left:18px; transform:rotate(-14deg); width:58px; height:17px;"></span>
+            <img src="./photos/winter_2027/biking_eluanbi_day3.jpg" alt="鵝鑾鼻國境之南地標實拍" style="object-position: center 30%;"/>
+            <div class="cap">Day 3 踩進鵝鑾鼻國境之南</div>
+          </div>
+          <div class="dark-polaroid">
+            <span class="tape tape-orange" style="top:-8px; left:22px; transform:rotate(-8deg); width:58px; height:17px;"></span>
+            <img src="./photos/winter_2027/biking_team_hotel.jpg" alt="車隊於旅宿前與隨隊休旅戒護車合影" style="object-position: center 65%;"/>
+            <div class="cap">專屬戒護車隨行・安全不硬撐</div>
+          </div>
+        </div>
+
+        <!-- 兩輪好型專屬報名 CTA 條 -->
+        <div class="biking-cta-panel">
+          <div class="biking-cta-copy">
+            <h3>🔥 12/31 前報名享早鳥優惠，兩人同行另有加碼！</h3>
+            <p>歡迎私訊粉專獲得詳細優惠資訊，或直接致電《兩輪好型》專屬報名專線 <strong>07-363-2049</strong></p>
+          </div>
+          <div class="biking-cta-btns">
+            <a class="btn-biking-fire" href="tel:073632049">📞 07-363-2049</a>
+            <a class="btn-biking-ghost" href="https://www.facebook.com/cms.edu/" target="_blank" rel="noopener noreferrer">💬 私訊 FB 粉專</a>
+            <a class="btn-biking-gold js-select-camp" href="#winter-inquiry" data-camp="2027 冬・兩輪好型單車營（1/25–1/29）">⚡ 30 秒線上詢問</a>
+          </div>
+        </div>
+
+        <div class="biking-organizer-foot">
+          主辦單位：尚學文教 × 高雄市楠梓藝文協會 ｜ 聯絡處：高雄市楠梓區軍校路 880 巷 38 號 ｜ 報名專線：07-363-2049
         </div>
       </div>
     </section>
@@ -1839,7 +2063,7 @@
     <!-- =========================================================
          PART 01：2027 尚學冬令營（校內 10 日互動課表）
          ========================================================= -->
-    <section class="mook-sec indoor-section" id="indoor-camp">
+    <section class="mook-sec indoor-section" id="indoor-camp" data-ga-section="indoor_camp">
       <div class="winter-container">
         <div class="sec-head">
           <span class="sec-kicker">CAMP 01 ・ 校內 10 日冬令營</span>
@@ -2252,192 +2476,23 @@
       </div>
     </section>
 
-    <!-- =========================================================
-         PART 02：重磅登場！2027 冬・兩輪好型（深岩暗黑跨頁特輯）
-         嚴守紅線：絕不提 3C、絕不寫價格、電話 07-363-2049、尚學文教 × 高雄市楠梓藝文協會
-         ========================================================= -->
-    <section class="mook-sec biking-spread" id="biking-camp">
+
+    <section style="padding: 0 16px 28px; background: var(--paper);" data-ga-section="trial_callout">
       <div class="winter-container">
-        <div class="biking-top-banner">
-          <div class="biking-stamp-box">
-            <span class="orange">2027 冬</span>
-            <span>・兩輪好型｜重磅登場</span>
+        <div class="winter-trial-callout" style="margin-top:0;">
+          <div class="wtc-copy">
+            <span class="wtc-badge">✨ 校外家長・轉班新生推薦</span>
+            <h2>正在觀望下學期安親班嗎？</h2>
+            <p>學期中換環境總是猶豫，不如趁寒假先讓孩子實際體驗尚學的帶班節奏與師資。孩子適應了、作息也習慣了，2/11 開學無縫銜接最安心！</p>
           </div>
-          <span class="biking-host-tag">主辦單位：尚學文教 × 高雄市楠梓藝文協會</span>
-        </div>
-
-        <div class="biking-hero-grid">
-          <div>
-            <h2 class="biking-headline">
-              來了！全高雄<span class="fire">最狂</span>的<br/>
-              <span class="gold">國小環島自行車隊</span>
-            </h2>
-
-            <div class="biking-date-bar">
-              <span>🚴‍♂️ 2027/1/25（一）– 1/29（五）｜台東出發，5 天熱血踩過 260KM！</span>
-            </div>
-
-            <p class="biking-story">
-              每次出發前，爸媽最常問：「孩子才國小，真的騎得完嗎？」<br/>
-              老實說，我們看過很多孩子，剛碰到上坡就想放棄；卻在隊友的加油聲裡，咬著牙一步一步展現出連自己都驚訝的意志力。當雙腳真的把台東踩到國境之南，這股靠自己撐過來的毅力，就是「兩輪好型」最想帶給孩子的禮物。
-            </p>
-
-            <div class="biking-badges">
-              <span class="b-badge age">🎯 小學一年級 ～ 國中三年級皆可參加</span>
-              <span class="b-badge early">🔥 12/31 前早鳥優惠・兩人同行另有加碼</span>
-            </div>
-
-            <div class="biking-cta-btns">
-              <a class="btn-biking-fire" href="tel:073632049">📞 報名專線 07-363-2049</a>
-              <a class="btn-biking-gold js-select-camp" href="#winter-inquiry" data-camp="2027 冬・兩輪好型單車營（1/25–1/29）">⚡ 線上詢問兩輪好型優惠</a>
-            </div>
-          </div>
-
-          <!-- 右欄：MOOK 風格拍立得雙拼貼＋紙膠帶＋印章 -->
-          <div class="biking-collage">
-            <div class="dark-polaroid main-shot">
-              <span class="tape tape-dark" style="top:-9px; left:18px; transform:rotate(-18deg);"></span>
-              <span class="tape tape-orange" style="top:-10px; right:22px; transform:rotate(14deg);"></span>
-              <img src="./photos/winter_2027/biking_peloton_back.jpg" alt="兩輪好型車隊列隊前行實拍"/>
-              <div class="cap">8 年帶隊穩穩領騎</div>
-            </div>
-
-            <div class="dark-polaroid sub-shot">
-              <span class="tape tape-orange" style="top:-8px; left:14px; transform:rotate(-10deg); width:52px; height:16px;"></span>
-              <img src="./photos/winter_2027/biking_victory_cover.jpg" alt="枋寮勝利舉手完騎合影" style="object-position: center 22%;"/>
-              <div class="cap">枋寮完騎・靠自己撐過來的榮耀！</div>
-            </div>
-
-            <div class="shouka-round-stamp" aria-hidden="true">
-              <span>5 DAYS</span>
-              <strong>260KM</strong>
-              <span>壽卡 460m</span>
-            </div>
-          </div>
-        </div>
-
-        <!-- 5 日 260KM 實戰路線（手繪風海拔虛線軌跡＋站點卡片） -->
-        <div class="route-board">
-          <div class="route-board-head">
-            <h3>📍 5 日 <span>260KM</span> 實戰路線：從太平洋一路踩上壽卡！</h3>
-            <span class="route-quote">「逆風與長坡不靠說教，踩過才知道自己有多強。」</span>
-          </div>
-
-          <div class="route-svg-wrap" aria-hidden="true">
-            <svg viewBox="0 0 960 132" fill="none" xmlns="http://www.w3.org/2000/svg">
-              <!-- 山峰剪影（壽卡 460m） -->
-              <path d="M210 92 L292 28 L334 56 L362 42 L430 92 Z" fill="rgba(234,94,40,0.22)" stroke="#EA5E28" stroke-width="2" stroke-linejoin="round"/>
-              <!-- 海浪意象（太平洋/國境之南） -->
-              <path d="M515 84 Q535 66 555 84 T595 84 T635 84" stroke="#64A8B8" stroke-width="2.5" stroke-linecap="round" opacity="0.8"/>
-              <path d="M675 90 Q695 76 715 90 T755 90" stroke="#64A8B8" stroke-width="2" stroke-linecap="round" opacity="0.65"/>
-              <!-- 虛線路線軌跡 -->
-              <path d="M60 94 C140 92, 215 40, 292 36 C375 32, 435 86, 520 86 C605 86, 675 74, 745 78 C815 82, 855 68, 900 58" stroke="#F8F5EE" stroke-width="3" stroke-dasharray="8 7" stroke-linecap="round"/>
-              <!-- 5 個節點 -->
-              <circle cx="60" cy="94" r="7" fill="#EA5E28" stroke="#FFF" stroke-width="2.5"/>
-              <circle cx="292" cy="36" r="8.5" fill="#F6C945" stroke="#181E1C" stroke-width="2.5"/>
-              <circle cx="520" cy="86" r="7" fill="#EA5E28" stroke="#FFF" stroke-width="2.5"/>
-              <circle cx="745" cy="78" r="7" fill="#EA5E28" stroke="#FFF" stroke-width="2.5"/>
-              <circle cx="900" cy="58" r="8" fill="#F6C945" stroke="#FFF" stroke-width="2.5"/>
-              <!-- 標籤文字 -->
-              <text x="292" y="18" text-anchor="middle" fill="#F6C945" font-size="13" font-weight="900" font-family="Noto Sans TC, sans-serif">▲ 壽卡鐵馬驛站 460m</text>
-              <text x="60" y="120" text-anchor="middle" fill="#F8F5EE" font-size="12" font-weight="800" font-family="Noto Sans TC, sans-serif">Day 1 台東</text>
-              <text x="292" y="120" text-anchor="middle" fill="#F6C945" font-size="12" font-weight="800" font-family="Noto Sans TC, sans-serif">Day 2 壽卡➔旭海</text>
-              <text x="520" y="120" text-anchor="middle" fill="#F8F5EE" font-size="12" font-weight="800" font-family="Noto Sans TC, sans-serif">Day 3 鵝鑾鼻國境之南</text>
-              <text x="745" y="120" text-anchor="middle" fill="#F8F5EE" font-size="12" font-weight="800" font-family="Noto Sans TC, sans-serif">Day 4 枋寮</text>
-              <text x="900" y="40" text-anchor="middle" fill="#F6C945" font-size="13" font-weight="900" font-family="Noto Sans TC, sans-serif">🏁 賦歸</text>
-            </svg>
-          </div>
-
-          <div class="route-days-grid">
-            <div class="route-day-card">
-              <div class="rd-top"><span>Day 1 ・ 1/25</span><span class="rd-km">30KM</span></div>
-              <div class="rd-path">台東 ➔ 太麻里</div>
-              <div class="rd-note">暖身適應隊形與海岸節奏</div>
-            </div>
-            <div class="route-day-card peak">
-              <div class="rd-top"><span>Day 2 ・ 1/26</span><span class="rd-km">70KM</span></div>
-              <div class="rd-path">太麻里 ➔ 壽卡（460m）➔ 旭海</div>
-              <div class="rd-note">🔥 翻越海拔 460 公尺壽卡驛站</div>
-            </div>
-            <div class="route-day-card">
-              <div class="rd-top"><span>Day 3 ・ 1/27</span><span class="rd-km">70KM</span></div>
-              <div class="rd-path">旭海 ➔ 鵝鑾鼻 ➔ 墾丁</div>
-              <div class="rd-note">一路踩進國境之南經典地標</div>
-            </div>
-            <div class="route-day-card">
-              <div class="rd-top"><span>Day 4 ・ 1/28</span><span class="rd-km">70KM</span></div>
-              <div class="rd-path">鵝鑾鼻 ➔ 枋寮</div>
-              <div class="rd-note">屏鵝海岸長距離耐力考驗</div>
-            </div>
-            <div class="route-day-card">
-              <div class="rd-top"><span>Day 5 ・ 1/29</span><span class="rd-km">20KM</span></div>
-              <div class="rd-path">枋寮賦歸</div>
-              <div class="rd-note">🏁 滿載毅力與成就感凱旋歸來</div>
-            </div>
-          </div>
-        </div>
-
-        <!-- 8 年帶隊經驗安全網 -->
-        <div class="safety-grid">
-          <div class="safety-card">
-            <div class="s-icon">🛡️</div>
-            <h4>3 位師長領騎＋押隊</h4>
-            <p>8 年豐富帶隊經驗，全程「前導領騎＋後衛押隊」，穩穩掌控車隊節奏與路況安全。</p>
-          </div>
-          <div class="safety-card">
-            <div class="s-icon">🚐</div>
-            <h4>專屬戒護車 3 分鐘內隨行</h4>
-            <p>隨隊專屬戒護車緊跟照護，孩子體力不支絕不硬撐，人車直接上車休息補給。</p>
-          </div>
-          <div class="safety-card">
-            <div class="s-icon">📞</div>
-            <h4>免家長陪騎・每晚報平安</h4>
-            <p>不要求家長陪騎，讓孩子在團隊中獨立完成挑戰，每晚定時電話向家中報平安。</p>
-          </div>
-        </div>
-
-        <!-- 實拍三連拍立得見證 -->
-        <div class="biking-gallery">
-          <div class="dark-polaroid">
-            <span class="tape tape-orange" style="top:-8px; right:16px; transform:rotate(12deg); width:58px; height:17px;"></span>
-            <img src="./photos/winter_2027/biking_shouka_day2.jpg" alt="壽卡鐵馬驛站車隊合影" style="object-position: center 30%;"/>
-            <div class="cap">Day 2 壽卡鐵馬驛站達陣！</div>
-          </div>
-          <div class="dark-polaroid">
-            <span class="tape tape-dark" style="top:-8px; left:18px; transform:rotate(-14deg); width:58px; height:17px;"></span>
-            <img src="./photos/winter_2027/biking_eluanbi_day3.jpg" alt="鵝鑾鼻國境之南地標實拍" style="object-position: center 30%;"/>
-            <div class="cap">Day 3 踩進鵝鑾鼻國境之南</div>
-          </div>
-          <div class="dark-polaroid">
-            <span class="tape tape-orange" style="top:-8px; left:22px; transform:rotate(-8deg); width:58px; height:17px;"></span>
-            <img src="./photos/winter_2027/biking_team_hotel.jpg" alt="車隊於旅宿前與隨隊休旅戒護車合影" style="object-position: center 65%;"/>
-            <div class="cap">專屬戒護車隨行・安全不硬撐</div>
-          </div>
-        </div>
-
-        <!-- 兩輪好型專屬報名 CTA 條 -->
-        <div class="biking-cta-panel">
-          <div class="biking-cta-copy">
-            <h3>🔥 12/31 前報名享早鳥優惠，兩人同行另有加碼！</h3>
-            <p>歡迎私訊粉專獲得詳細優惠資訊，或直接致電《兩輪好型》專屬報名專線 <strong>07-363-2049</strong></p>
-          </div>
-          <div class="biking-cta-btns">
-            <a class="btn-biking-fire" href="tel:073632049">📞 07-363-2049</a>
-            <a class="btn-biking-ghost" href="https://www.facebook.com/cms.edu/" target="_blank" rel="noopener noreferrer">💬 私訊 FB 粉專</a>
-            <a class="btn-biking-gold js-select-camp" href="#winter-inquiry" data-camp="2027 冬・兩輪好型單車營（1/25–1/29）">⚡ 30 秒線上詢問</a>
-          </div>
-        </div>
-
-        <div class="biking-organizer-foot">
-          主辦單位：尚學文教 × 高雄市楠梓藝文協會 ｜ 聯絡處：高雄市楠梓區軍校路 880 巷 38 號 ｜ 報名專線：07-363-2049
+          <a href="#winter-inquiry" data-ga-cta="trial_to_inquiry">卡位寒假體驗與早鳥 →</a>
         </div>
       </div>
     </section>
-
     <!-- =========================================================
          PART 03：2027 寒假營隊專屬 30 秒快速詢問表單
          ========================================================= -->
-    <section class="mook-sec inquiry-section" id="winter-inquiry">
+    <section class="mook-sec inquiry-section" id="winter-inquiry" data-ga-section="winter_inquiry">
       <div class="winter-container">
         <div class="sec-head">
           <span class="sec-kicker">30-SECOND INQUIRY ・ 免出門問名額與早鳥</span>
@@ -2774,6 +2829,65 @@
           });
         });
       }
+    })();
+  </script>
+
+  <script>
+    (function () {
+      if (typeof gtag !== 'function') return;
+
+      // 1. 區域級曝光監聽器（IntersectionObserver）：每個區塊進入視窗 25% 時精準上報一次
+      var seenSections = {};
+      if ('IntersectionObserver' in window) {
+        var io = new IntersectionObserver(function (entries) {
+          entries.forEach(function (entry) {
+            if (entry.isIntersecting) {
+              var secId = entry.target.getAttribute('data-ga-section');
+              if (secId && !seenSections[secId]) {
+                seenSections[secId] = true;
+                gtag('event', 'section_view', {
+                  section_id: secId,
+                  page_path: '/winter-2027.html'
+                });
+                io.unobserve(entry.target);
+              }
+            }
+          });
+        }, { threshold: 0.25 });
+
+        document.querySelectorAll('[data-ga-section]').forEach(function (el) {
+          io.observe(el);
+        });
+      }
+
+      // 2. 輔助捲動里程碑（25% / 50% / 75% / 90%）
+      var milestones = [25, 50, 75, 90];
+      var hitMilestones = {};
+      window.addEventListener('scroll', function () {
+        var docH = document.documentElement.scrollHeight - window.innerHeight;
+        if (docH <= 0) return;
+        var pct = Math.round((window.scrollY / docH) * 100);
+        milestones.forEach(function (m) {
+          if (pct >= m && !hitMilestones[m]) {
+            hitMilestones[m] = true;
+            gtag('event', 'scroll_depth', {
+              percent_scrolled: m,
+              page_path: '/winter-2027.html'
+            });
+          }
+        });
+      }, { passive: true });
+
+      // 3. 重要 CTA 與電話點擊追蹤
+      document.querySelectorAll('[data-ga-cta], a[href^="tel:"]').forEach(function (el) {
+        el.addEventListener('click', function () {
+          var name = el.getAttribute('data-ga-cta') || el.getAttribute('href');
+          gtag('event', 'cta_click', {
+            cta_name: name,
+            page_path: '/winter-2027.html'
+          });
+        });
+      });
     })();
   </script>
 </body>
